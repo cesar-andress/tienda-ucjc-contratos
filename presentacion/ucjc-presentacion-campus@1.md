@@ -164,14 +164,14 @@ Una fila por variante. La release es el tag que demuestra la conformidad.
 
 | Variante | Repo | Responsable | Release conforme | Fecha | Firma / visto bueno |
 | --- | --- | --- | --- | --- | --- |
-| Identidad A | `ucjc-ecommerce-identidad/tienda-ucjc-identidad` | | | | |
+| Identidad A | `ucjc-ecommerce-identidad/tienda-ucjc-identidad` |  | | | |
 | Identidad B | `Juampee/ucjc-identidad-plus` | | | | |
-| Descubrimiento A | `dani84mol/tienda-ucjc-descubrimiento` | | | | |
+| Descubrimiento A | `dani84mol/tienda-ucjc-descubrimiento` | Daniel Molina Viton | 2.19 | 29/11/2026 | Firmado |
 | Descubrimiento B | `tienda-ucjc-compra/tienda-ucjc-descubrimiento-B` | | | | |
 | Descubrimiento C | `Juampee/descubrimiento-muy-mejorado` | | | | |
 | Compra A | `tienda-ucjc-compra/tienda-ucjc-compra` | | | | |
 | Compra B | `ucjc-ecommerce-identidad/tienda-ucjc-compra-b` | | | | |
-| Compra C | `dani84mol/tienda-ucjc-compra` | | | | |
+| Compra C | `dani84mol/tienda-ucjc-compra` | Daniel Molina Viton | 4.7 | 29/11/2026 | Firmado |
 | Datos A | `hansjeffas/tienda-ucjc-datos` | | | | |
 | Datos B | `Juampee/ucjc-datos-alt2` | | | | |
 
