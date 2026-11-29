@@ -72,8 +72,12 @@ No cambia `anadir-al-carrito@1` ni `pedido-confirmado@1`.
 
 | Equipo | Rol | Nombre del responsable | Fecha | Firma / visto bueno |
 | --- | --- | --- | --- | --- |
-| Descubrimiento | Emisor | | | |
-| Compra | Consumidor | | | |
+| Descubrimiento A | Emisor | Daniel Molina Viton | 29/11/2026 | Firmado |
+| Descubrimiento B | Emisor | | | |
+| Descubrimiento C | Emisor | | | |
+| Compra A | Consumidor | | | |
+| Compra B | Consumidor | | | |
+| Compra C | Consumidor | Daniel Molina Viton | 29/11/2026 | Firmado |
 | Datos A | Consumidor | Hans Jefferson Arauco Sanchez| 23/11/2026 | Firmado |
 | Datos B | Consumidor | | | |
 
