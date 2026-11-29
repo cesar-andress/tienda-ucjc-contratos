@@ -72,7 +72,7 @@ catálogo ahora.
 | --- | --- | --- | --- | --- |
 | Descubrimiento | Emisor | | | |
 | Compra | Consumidor | | | |
-| Datos A | Consumidor | | | |
+| Datos A | Consumidor | Hans Jefferson Arauco Sanchez| 30/11/2026 | Firmado |
 | Datos B | Consumidor | | | |
 
 ## Estado del contrato

@@ -172,7 +172,7 @@ Una fila por variante. La release es el tag que demuestra la conformidad.
 | Compra A | `tienda-ucjc-compra/tienda-ucjc-compra` | | | | |
 | Compra B | `ucjc-ecommerce-identidad/tienda-ucjc-compra-b` | | | | |
 | Compra C | `dani84mol/tienda-ucjc-compra` | | | | |
-| Datos A | `hansjeffas/tienda-ucjc-datos` | | | | |
+| Datos A | `hansjeffas/tienda-ucjc-datos` | Hans Jefferson Arauco Sanchez| 0.3.0 | 30/11/2026 | Firmado |
 | Datos B | `Juampee/ucjc-datos-alt2` | | | | |
 
 ## Estado del contrato
