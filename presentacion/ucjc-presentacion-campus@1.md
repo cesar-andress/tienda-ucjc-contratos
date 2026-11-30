@@ -14,7 +14,7 @@ No es un evento del bus. Es el contrato de estilo y script comunes que impone el
 | --- | --- |
 | Versión del contrato | `1` |
 | ¿Sustituye a una versión anterior? | no |
-| Shell mínimo | tag `v0.3.10` (sirve `comun/campus.css` y `comun/campus.js` con `adoptar`) |
+| Shell mínimo | tag `v0.3.12` (sirve `comun/campus.css` y `comun/campus.js` con `adoptar` vía `adoptedStyleSheets`) |
 
 ## Quién lo impone
 
@@ -186,5 +186,5 @@ Una fila por variante. La release es el tag que demuestra la conformidad.
 - `2026-11-25` — Propuesta del profesor: estilo y script comunes desde el shell; firma por variante.
 - `2026-11-25` — API en español (`emitir` / `escuchar` / `leerTokens` / `adoptar`).
 - `2026-11-25` — Fechas de entrada en vigor, valores de reserva, sin `!important`, listeners que se quitan, un test por evento emitido.
-- `2026-11-25` — Tabla de variables con reserva típica; API documentada; shell mínimo `v0.3.10`.
-- `2026-11-25` — `adoptar()` con `adoptedStyleSheets`: la hoja sobrevive a los repintados con `innerHTML`; `leerTokens().presentacion` devuelve `1` sin comillas.
+- `2026-11-25` — Tabla de variables con reserva típica; API documentada.
+- `2026-11-25` — `adoptar()` con `adoptedStyleSheets` (no `<link>`): sobrevive a `innerHTML`; `leerTokens().presentacion` sin comillas; shell mínimo `v0.3.12`.
