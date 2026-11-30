@@ -119,6 +119,20 @@ Si Identidad no acepta email obligatorio, o exige `permisos`/`roles` en el `deta
 | Compra | Consumidor | Adrián Pingarrón | 2026-11-04 | OK oral + release `v0.2.0` escucha el evento |
 | Datos B | Consumidor | Juan Pedro Faba Prados | 2026-11-04 | OK oral + release `v0.2.0` escucha el evento |
 
+## Responsables que aprueban
+
+Una fila por variante. La release es el tag que demuestra la conformidad.
+
+| Variante | Repo | Responsable | Fecha | Firma / visto bueno |
+| --- | --- | --- | --- | --- | --- |
+| Identidad A | `ucjc-ecommerce-identidad/tienda-ucjc-identidad` | | | |
+| Identidad B | `Juampee/ucjc-identidad-plus` | | | |
+| Compra A | `tienda-ucjc-compra/tienda-ucjc-compra` | | | |
+| Compra B | `ucjc-ecommerce-identidad/tienda-ucjc-compra-b` | | | |
+| Compra C | `dani84mol/tienda-ucjc-compra` | Daniel Molina Viton | 29/11/2026 | Firmado |
+| Datos A | `hansjeffas/tienda-ucjc-datos` | | | |
+| Datos B | `Juampee/ucjc-datos-alt2` | | | |
+
 ## Estado del contrato
 
 - [ ] `propuesto`
