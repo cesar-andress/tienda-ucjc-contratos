@@ -5,18 +5,18 @@ Repositorio central de **contratos** de la práctica **Tienda UCJC** (Desarrollo
 **Repositorio (público):** https://github.com/cesar-andress/tienda-ucjc-contratos  
 **Shell en vivo:** https://cesar-andress.github.io/tienda-ucjc-shell/
 
-## Situación actual (30/11/2026) · tag `v0.2.8`
+## Situación actual (30/11/2026) · tag `v0.2.9`
 
 | Hecho | Estado |
 | --- | --- |
-| Tag / release | **`v0.2.8`** — `presentacion-campus@1` + shell mínimo `v0.3.12` |
+| Tag / release | **`v0.2.9`** — firmas parciales de PRs #4–#15 + shell mínimo `v0.3.13` |
 | Este repositorio | **Público** (escritura solo el profesor) |
 | Firmados | Flujo mínimo `@1` + [`campana-cambiada@1`](eventos/ucjc-descubrimiento-campana-cambiada@1.md) |
 | Propuestos (eventos) | [`pedido-confirmado@2`](eventos/ucjc-compra-pedido-confirmado@2.md) · [`moneda-cambiada@1`](eventos/ucjc-descubrimiento-moneda-cambiada@1.md) |
-| Propuesto (presentación) | [`presentacion-campus@1`](presentacion/ucjc-presentacion-campus@1.md) — CSS/JS del shell |
+| Propuesto (presentación) | [`presentacion-campus@1`](presentacion/ucjc-presentacion-campus@1.md) — firmas por variante incompletas |
 | Mesa BF | [`PROPUESTA-BLACK-FRIDAY.md`](eventos/PROPUESTA-BLACK-FRIDAY.md) |
-| Shell | Tag **`v0.3.12`** · https://cesar-andress.github.io/tienda-ucjc-shell/ |
-| PRs abiertos | Varias firmas de alumnos (#5–#15) — revisar antes de mergear; **#3** Compra no mergear tal cual |
+| Shell | Tag **`v0.3.13`** · https://cesar-andress.github.io/tienda-ucjc-shell/ |
+| PRs | Firmas absorbidas en `main` (`v0.2.9`). Cerrar a mano (el token no puede): **rechazar** #3 #6 · **obsoleto** shell #2 · **superados** #4 #5 #7 #8 #9 #10 #11 #12 #14 #15 |
 
 ### Los tres mensajes del flujo mínimo (nombres canónicos)
 

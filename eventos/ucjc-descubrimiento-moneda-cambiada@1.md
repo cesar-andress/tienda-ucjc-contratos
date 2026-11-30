@@ -70,9 +70,13 @@ catálogo ahora.
 
 | Equipo | Rol | Nombre del responsable | Fecha | Firma / visto bueno |
 | --- | --- | --- | --- | --- |
-| Descubrimiento | Emisor | | | |
-| Compra | Consumidor | | | |
-| Datos A | Consumidor | | | |
+| Descubrimiento A | Emisor | Daniel Molina Viton | 2026-11-29 | Firmado (PR #11) |
+| Descubrimiento B | Emisor | | | |
+| Descubrimiento C | Emisor | | | |
+| Compra A | Consumidor | | | |
+| Compra B | Consumidor | | | |
+| Compra C | Consumidor | Daniel Molina Viton | 2026-11-29 | Firmado (PR #11) |
+| Datos A | Consumidor | Hans Jefferson Arauco Sanchez | 2026-11-29 | Firmado (PR #14) |
 | Datos B | Consumidor | | | |
 
 ## Estado del contrato
@@ -84,3 +88,4 @@ catálogo ahora.
 ## Historial
 
 - `2026-11-25` — Propuesta del profesor (Black Friday / aula 25/11). En el shell ya hay selectores EUR/USD en Descubrimiento; falta el contrato.
+- `2026-11-30` — Firmas parciales Descubrimiento A / Compra C / Datos A (PRs #11/#14). Sigue `propuesto`.

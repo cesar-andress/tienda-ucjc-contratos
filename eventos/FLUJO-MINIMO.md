@@ -31,13 +31,13 @@ Nada m谩s entra en el paquete `@1`. Listados de usuarios, stock inverso Compra鈫
 
 Adem谩s, para entrar en el shell: `remote.js` + `export default` + Pages HTTPS (ver contrato de carga del shell). Eso es **release**, no contrato.
 
-## Estado (30/11/2026) 路 tag contratos `v0.2.8`
+## Estado (30/11/2026) 路 tag contratos `v0.2.9`
 
 1. Los tres ficheros del flujo m铆nimo siguen **`firmado`**.
 2. [`campana-cambiada@1`](ucjc-descubrimiento-campana-cambiada@1.md) **`firmado`**.
 3. En `propuesto` (mesa): [`pedido-confirmado@2`](ucjc-compra-pedido-confirmado@2.md) y
    [`moneda-cambiada@1`](ucjc-descubrimiento-moneda-cambiada@1.md).
    Ver [`PROPUESTA-BLACK-FRIDAY.md`](PROPUESTA-BLACK-FRIDAY.md).
-4. Presentaci贸n: [`../presentacion/ucjc-presentacion-campus@1.md`](../presentacion/ucjc-presentacion-campus@1.md) **`propuesto`** (firma por variante el 30/11).
-5. Shell en vivo: tag **`v0.3.12`**.  
-   Nota: Datos A escucha `pedido-confirmado@2`; con Compra en `@1`, `?datos=a` puede no ver pedidos nuevos.
+4. Presentaci贸n: [`../presentacion/ucjc-presentacion-campus@1.md`](../presentacion/ucjc-presentacion-campus@1.md) **`propuesto`** (firmas parciales por variante el 30/11).
+5. Shell en vivo: tag **`v0.3.13`**.  
+   Nota: Datos A `v0.3.0` ya oye `@1` y `@2`; el riesgo de 芦solo `@2`禄 era de releases viejas.

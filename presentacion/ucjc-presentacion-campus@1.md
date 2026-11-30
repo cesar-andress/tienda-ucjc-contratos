@@ -14,7 +14,7 @@ No es un evento del bus. Es el contrato de estilo y script comunes que impone el
 | --- | --- |
 | Versión del contrato | `1` |
 | ¿Sustituye a una versión anterior? | no |
-| Shell mínimo | tag `v0.3.12` (sirve `comun/campus.css` y `comun/campus.js` con `adoptar` vía `adoptedStyleSheets`) |
+| Shell mínimo | tag `v0.3.13` (sirve `comun/campus.css` y `comun/campus.js` con `adoptar` vía `adoptedStyleSheets`) |
 
 ## Quién lo impone
 
@@ -166,13 +166,13 @@ Una fila por variante. La release es el tag que demuestra la conformidad.
 | --- | --- | --- | --- | --- | --- |
 | Identidad A | `ucjc-ecommerce-identidad/tienda-ucjc-identidad` | | | | |
 | Identidad B | `Juampee/ucjc-identidad-plus` | | | | |
-| Descubrimiento A | `dani84mol/tienda-ucjc-descubrimiento` | | | | |
-| Descubrimiento B | `tienda-ucjc-compra/tienda-ucjc-descubrimiento-B` | | | | |
+| Descubrimiento A | `dani84mol/tienda-ucjc-descubrimiento` | Daniel Molina Viton | `v0.2.21` | 2026-11-29 | Firmado (PR #15) |
+| Descubrimiento B | `tienda-ucjc-compra/tienda-ucjc-descubrimiento-B` | Adrián Pingarrón | `v0.1.5` | 2026-11-25 | OK (PR #6, tag corregido) |
 | Descubrimiento C | `Juampee/descubrimiento-muy-mejorado` | | | | |
-| Compra A | `tienda-ucjc-compra/tienda-ucjc-compra` | | | | |
+| Compra A | `tienda-ucjc-compra/tienda-ucjc-compra` | Adrián Pingarrón | `v0.2.1` | 2026-11-30 | OK (PR #6, tag corregido al corte) |
 | Compra B | `ucjc-ecommerce-identidad/tienda-ucjc-compra-b` | | | | |
-| Compra C | `dani84mol/tienda-ucjc-compra` | | | | |
-| Datos A | `hansjeffas/tienda-ucjc-datos` | | | | |
+| Compra C | `dani84mol/tienda-ucjc-compra` | Daniel Molina Viton | `v0.4.7` | 2026-11-29 | Firmado (PR #15) |
+| Datos A | `hansjeffas/tienda-ucjc-datos` | Hans Jefferson Arauco Sanchez | `v0.3.0` | 2026-11-29 | Firmado (PR #14) |
 | Datos B | `Juampee/ucjc-datos-alt2` | | | | |
 
 ## Estado del contrato
@@ -181,6 +181,8 @@ Una fila por variante. La release es el tag que demuestra la conformidad.
 - [ ] `firmado`
 - [ ] `deprecado`
 
+> Firma **por variante**. El contrato pasa a `firmado` cuando todas las variantes enchufadas en el shell tengan fila completa. Hoy faltan Identidad A/B, Descubrimiento C, Compra B y Datos B.
+
 ## Historial
 
 - `2026-11-25` — Propuesta del profesor: estilo y script comunes desde el shell; firma por variante.
@@ -188,3 +190,4 @@ Una fila por variante. La release es el tag que demuestra la conformidad.
 - `2026-11-25` — Fechas de entrada en vigor, valores de reserva, sin `!important`, listeners que se quitan, un test por evento emitido.
 - `2026-11-25` — Tabla de variables con reserva típica; API documentada.
 - `2026-11-25` — `adoptar()` con `adoptedStyleSheets` (no `<link>`): sobrevive a `innerHTML`; `leerTokens().presentacion` sin comillas; shell mínimo `v0.3.12`.
+- `2026-11-30` — Firmas parciales de PRs #6/#14/#15 (tags alineados al shell `v0.3.13`). Sigue `propuesto`. Shell mínimo `v0.3.13`.

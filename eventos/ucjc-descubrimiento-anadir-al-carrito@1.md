@@ -83,6 +83,17 @@ Si Descubrimiento o Compra no aceptan el nombre o los campos, abrir Issue `confl
 | Descubrimiento | Emisor | Daniel Molina Vitón | 2026-11-04 | OK oral + release `v0.2.0` emite el evento |
 | Compra | Consumidor | Adrián Pingarrón | 2026-11-04 | OK oral + release `v0.2.0` escucha el evento |
 
+### Variantes (30/11)
+
+| Variante | Repo | Responsable | Fecha | Firma / visto bueno |
+| --- | --- | --- | --- | --- |
+| Descubrimiento A | `dani84mol/tienda-ucjc-descubrimiento` | Daniel Molina Viton | 2026-11-29 | Firmado (PR #9) |
+| Descubrimiento B | `tienda-ucjc-compra/tienda-ucjc-descubrimiento-B` | | | |
+| Descubrimiento C | `Juampee/descubrimiento-muy-mejorado` | | | |
+| Compra A | `tienda-ucjc-compra/tienda-ucjc-compra` | | | |
+| Compra B | `ucjc-ecommerce-identidad/tienda-ucjc-compra-b` | | | |
+| Compra C | `dani84mol/tienda-ucjc-compra` | Daniel Molina Viton | 2026-11-29 | Firmado (PR #9) |
+
 ## Estado del contrato
 
 - [ ] `propuesto`

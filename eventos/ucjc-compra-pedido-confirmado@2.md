@@ -81,8 +81,10 @@ Igual que en `@1`: `productoId`, `nombre`, `precio`, `cantidad` (todos obligator
 
 | Equipo | Rol | Nombre del responsable | Fecha | Firma / visto bueno |
 | --- | --- | --- | --- | --- |
-| Compra | Emisor | | | |
-| Datos A | Consumidor | Hans Jefferson Arauco Sanchez| 23/11/2026 | Firmado |
+| Compra A | Emisor | Adrián Pingarrón | 2026-11-23 | OK + próximo release (PR #6; estado del contrato sigue `propuesto`) |
+| Compra B | Emisor | | | |
+| Compra C | Emisor | Daniel Molina Viton | 2026-11-29 | Firmado (PR #8) |
+| Datos A | Consumidor | Hans Jefferson Arauco Sanchez | 2026-11-23 | Firmado |
 | Datos B | Consumidor | | | |
 
 ## Estado del contrato
@@ -94,3 +96,4 @@ Igual que en `@1`: `productoId`, `nombre`, `precio`, `cantidad` (todos obligator
 ## Historial
 
 - `2026-11-23` — Propuesta del profesor (Black Friday).
+- `2026-11-30` — Firmas parciales (PRs #4/#6/#8). Sigue `propuesto`: el defecto del shell (Compra A) emite `@1`.
