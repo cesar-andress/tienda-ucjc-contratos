@@ -164,13 +164,13 @@ Una fila por variante. La release es el tag que demuestra la conformidad.
 
 | Variante | Repo | Responsable | Release conforme | Fecha | Firma / visto bueno |
 | --- | --- | --- | --- | --- | --- |
-| Identidad A | `ucjc-ecommerce-identidad/tienda-ucjc-identidad` | | | | |
+| Identidad A | `ucjc-ecommerce-identidad/tienda-ucjc-identidad` | Sebastián Blanco | `v0.2.11` | 2026-12-07 | Firmado (PR #16) |
 | Identidad B | `Juampee/ucjc-identidad-plus` | | | | |
 | Descubrimiento A | `dani84mol/tienda-ucjc-descubrimiento` | Daniel Molina Viton | `v0.2.21` | 2026-11-29 | Firmado (PR #15) |
 | Descubrimiento B | `tienda-ucjc-compra/tienda-ucjc-descubrimiento-B` | Adrián Pingarrón | `v0.1.5` | 2026-11-25 | OK (PR #6, tag corregido) |
 | Descubrimiento C | `Juampee/descubrimiento-muy-mejorado` | | | | |
 | Compra A | `tienda-ucjc-compra/tienda-ucjc-compra` | Adrián Pingarrón | `v0.2.1` | 2026-11-30 | OK (PR #6, tag corregido al corte) |
-| Compra B | `ucjc-ecommerce-identidad/tienda-ucjc-compra-b` | | | | |
+| Compra B | `ucjc-ecommerce-identidad/tienda-ucjc-compra-b` | Sebastián Blanco | `v0.3.2` | 2026-12-07 | Firmado (PR #16) |
 | Compra C | `dani84mol/tienda-ucjc-compra` | Daniel Molina Viton | `v0.4.7` | 2026-11-29 | Firmado (PR #15) |
 | Datos A | `hansjeffas/tienda-ucjc-datos` | Hans Jefferson Arauco Sanchez | `v0.3.0` | 2026-11-29 | Firmado (PR #14) |
 | Datos B | `Juampee/ucjc-datos-alt2` | | | | |
