@@ -2,7 +2,7 @@
 
 Un fichero Markdown por evento. Si no está en `main`, no cuenta para la tienda.
 
-- Tag del repo: **`v0.2.9`** (firmas parciales 30/11 + `presentacion-campus@1` propuesto)
+- Tag del repo: **`v0.2.10`** (firma campus Identidad A / Compra B · shell `v0.3.14` · `presentacion-campus@1` sigue propuesto)
 - Flujo mínimo: tres contratos **`firmado`** — [`FLUJO-MINIMO.md`](FLUJO-MINIMO.md)
 - Black Friday (mesa 25/11): [`PROPUESTA-BLACK-FRIDAY.md`](PROPUESTA-BLACK-FRIDAY.md)
 - Ejemplo de formato (no implementar): [`EJEMPLO-como-rellenar.md`](EJEMPLO-como-rellenar.md)
