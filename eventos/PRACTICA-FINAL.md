@@ -1,7 +1,7 @@
 # Práctica final · cierre Tienda UCJC (14/12–16/12)
 
 Documento del profesor. Shell mínimo de referencia: **`v0.3.16`**.  
-Contratos repo tag: **`v0.2.14`**.
+Contratos repo tag: **`v0.2.15`** (todos los grupos firmantes).
 
 ## Regla de permanencia en el shell
 

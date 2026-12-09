@@ -72,23 +72,26 @@ No cambia `anadir-al-carrito@1` ni `pedido-confirmado@1`.
 
 | Equipo | Rol | Nombre del responsable | Fecha | Firma / visto bueno |
 | --- | --- | --- | --- | --- |
-| Descubrimiento A | Emisor | Daniel Molina Viton | 2026-11-29 | Firmado (PR #10) |
-| Descubrimiento B | Emisor | | | |
-| Descubrimiento C | Emisor | | | |
-| Compra A | Consumidor | | | |
-| Compra B | Consumidor | | | |
-| Compra C | Consumidor | Daniel Molina Viton | 2026-11-29 | Firmado (PR #10) |
-| Datos A | Consumidor | Hans Jefferson Arauco Sanchez | 2026-11-23 | Firmado |
-| Datos B | Consumidor | | | |
+| Descubrimiento A | Emisor | Daniel Molina Viton | 2026-12-09 | Firmado (2026-12-09) |
+| Descubrimiento B | Emisor | Adrián Pingarrón | 2026-12-09 | Firmado (2026-12-09) |
+| Descubrimiento C | Emisor | Juan Pedro Faba Prados | 2026-12-09 | Firmado (2026-12-09) |
+| Compra A | Consumidor | Adrián Pingarrón | 2026-12-09 | Firmado (2026-12-09) |
+| Compra B | Consumidor | Sebastián Blanco | 2026-12-09 | Firmado (2026-12-09) |
+| Compra C | Consumidor | Daniel Molina Viton | 2026-12-09 | Firmado (2026-12-09) |
+| Datos A | Consumidor | Hans Jefferson Arauco Sanchez | 2026-12-09 | Firmado (2026-12-09) |
+| Datos B | Consumidor | Juan Pedro Faba Prados | 2026-12-09 | Firmado (2026-12-09) |
+
 
 ## Estado del contrato
 
 - [ ] `propuesto`
-- [x] `firmado`
+- [x] `firmado` — todos los grupos firmantes (2026-12-09)
 - [ ] `deprecado`
+
 
 ## Historial
 
 - `2026-11-23` — Propuesta del profesor (Black Friday).
 - `2026-11-23` — Campos reducidos a cuatro; Identidad fuera.
 - `2026-11-23` — Estado → **`firmado`** (PR #1 · dani84mol / Descubrimiento).
+- `2026-12-09` — Todas las variantes firmantes (v0.2.15).

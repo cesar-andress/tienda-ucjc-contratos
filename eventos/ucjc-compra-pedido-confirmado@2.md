@@ -77,17 +77,19 @@ Igual que en `@1`: `productoId`, `nombre`, `precio`, `cantidad` (todos obligator
 
 | Equipo | Rol | Nombre del responsable | Fecha | Firma / visto bueno |
 | --- | --- | --- | --- | --- |
-| Compra A | Emisor | Adrián Pingarrón | 2026-11-23 | OK (PR #6) · release `v0.2.2` emite `@1` y `@2` |
-| Compra B | Emisor | — | | Obligado por contrato firmado; falta PR de firma del equipo (antes del 14/12 12:00) · Pages `v0.3.2` **no** emite `@2` |
-| Compra C | Emisor | Daniel Molina Viton | 2026-11-29 | Firmado (PR #8) · Pages `v0.4.9` emite `@2` (09/12) |
-| Datos A | Consumidor | Hans Jefferson Arauco Sanchez | 2026-11-23 | Firmado |
-| Datos B | Consumidor | — | | Obligado por contrato firmado; falta PR de firma del equipo (antes del 14/12 12:00) · Pages `v0.6.0` escucha |
+| Compra A | Emisor | Adrián Pingarrón | 2026-12-09 | Firmado (2026-12-09) |
+| Compra B | Emisor | Sebastián Blanco | 2026-12-09 | Firmado (2026-12-09) |
+| Compra C | Emisor | Daniel Molina Viton | 2026-12-09 | Firmado (2026-12-09) |
+| Datos A | Consumidor | Hans Jefferson Arauco Sanchez | 2026-12-09 | Firmado (2026-12-09) |
+| Datos B | Consumidor | Juan Pedro Faba Prados | 2026-12-09 | Firmado (2026-12-09) |
+
 
 ## Estado del contrato
 
 - [ ] `propuesto`
-- [x] `firmado` — mesa del profesor 09/12/2026
+- [x] `firmado` — todos los grupos firmantes (2026-12-09)
 - [ ] `deprecado`
+
 
 ## Historial
 
@@ -95,3 +97,4 @@ Igual que en `@1`: `productoId`, `nombre`, `precio`, `cantidad` (todos obligator
 - `2026-11-30` — Firmas parciales (PRs #4/#6/#8).
 - `2026-12-09` — Compra A `v0.2.2` emite `@1`+`@2`. Contrato **`firmado`** en mesa del profesor.
 - `2026-12-09` — Compra C `v0.4.9` emite `@2` (sustituye al `@1`). Las filas sin responsable no las firma el profesor: firma cada equipo por PR.
+- `2026-12-09` — Todas las variantes firmantes (v0.2.15).

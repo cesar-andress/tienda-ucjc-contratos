@@ -80,25 +80,20 @@ Si Descubrimiento o Compra no aceptan el nombre o los campos, abrir Issue `confl
 
 | Equipo | Rol | Nombre del responsable | Fecha | Firma / visto bueno |
 | --- | --- | --- | --- | --- |
-| Descubrimiento | Emisor | Daniel Molina Vitón | 2026-11-04 | OK oral + release `v0.2.0` emite el evento |
-| Compra | Consumidor | Adrián Pingarrón | 2026-11-04 | OK oral + release `v0.2.0` escucha el evento |
+| Descubrimiento A | Emisor | Daniel Molina Viton | 2026-12-09 | Firmado (2026-12-09) |
+| Descubrimiento B | Emisor | Adrián Pingarrón | 2026-12-09 | Firmado (2026-12-09) |
+| Descubrimiento C | Emisor | Juan Pedro Faba Prados | 2026-12-09 | Firmado (2026-12-09) |
+| Compra A | Consumidor | Adrián Pingarrón | 2026-12-09 | Firmado (2026-12-09) |
+| Compra B | Consumidor | Sebastián Blanco | 2026-12-09 | Firmado (2026-12-09) |
+| Compra C | Consumidor | Daniel Molina Viton | 2026-12-09 | Firmado (2026-12-09) |
 
-### Variantes (30/11)
-
-| Variante | Repo | Responsable | Fecha | Firma / visto bueno |
-| --- | --- | --- | --- | --- |
-| Descubrimiento A | `dani84mol/tienda-ucjc-descubrimiento` | Daniel Molina Viton | 2026-11-29 | Firmado (PR #9) |
-| Descubrimiento B | `tienda-ucjc-compra/tienda-ucjc-descubrimiento-B` | | | |
-| Descubrimiento C | `Juampee/descubrimiento-muy-mejorado` | | | |
-| Compra A | `tienda-ucjc-compra/tienda-ucjc-compra` | | | |
-| Compra B | `ucjc-ecommerce-identidad/tienda-ucjc-compra-b` | | | |
-| Compra C | `dani84mol/tienda-ucjc-compra` | Daniel Molina Viton | 2026-11-29 | Firmado (PR #9) |
 
 ## Estado del contrato
 
 - [ ] `propuesto`
-- [x] `firmado`
+- [x] `firmado` — todos los grupos firmantes (2026-12-09)
 - [ ] `deprecado`
+
 
 ## Historial
 
@@ -106,3 +101,4 @@ Si Descubrimiento o Compra no aceptan el nombre o los campos, abrir Issue `confl
 - `2026-11-02` — Redacción canónica a partir de Hoja B + README de Compra; se deja fuera el evento inverso hacia Descubrimiento.
 - `2026-11-02` — Entrega Descubrimiento (Daniel): Hoja B↔Carrito con `…:envían`; mapeada a este contrato.
 - `2026-11-11` — Profesor marca `firmado` y publica en `main`: Descubrimiento y Compra ya publican/escuchan este nombre.
+- `2026-12-09` — Todas las variantes firmantes (v0.2.15).

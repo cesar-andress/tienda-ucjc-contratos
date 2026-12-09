@@ -165,26 +165,26 @@ Una fila por variante. La release es el tag que demuestra la conformidad.
 
 | Variante | Repo | Responsable | Release conforme | Fecha | Firma / visto bueno |
 | --- | --- | --- | --- | --- | --- |
-| Identidad A | `ucjc-ecommerce-identidad/tienda-ucjc-identidad` | Sebastián Blanco | `v0.2.11` | 2026-12-07 | Firmado (PR #16) |
-| Identidad B | `Juampee/ucjc-identidad-plus` | — | `v0.4.0` | | Pages con campus · falta PR de firma del equipo (antes del 14/12 12:00) |
-| Descubrimiento A | `dani84mol/tienda-ucjc-descubrimiento` | Daniel Molina Viton | `v0.2.21` | 2026-11-29 | Firmado (PR #15) |
-| Descubrimiento B | `tienda-ucjc-compra/tienda-ucjc-descubrimiento-B` | — | `v0.1.7` | | Pages con campus desde 09/12 09:51 · falta PR de firma del equipo (antes del 14/12 12:00) |
-| Descubrimiento C | `Juampee/descubrimiento-muy-mejorado` | — | `v0.3.0` | | Pages con campus · falta PR de firma del equipo (antes del 14/12 12:00) |
-| Compra A | `tienda-ucjc-compra/tienda-ucjc-compra` | Adrián Pingarrón | `v0.2.2` | 2026-11-30 | Firmado (PR #6) |
-| Compra B | `ucjc-ecommerce-identidad/tienda-ucjc-compra-b` | Sebastián Blanco | `v0.3.2` | 2026-12-07 | Firmado (PR #16) |
-| Compra C | `dani84mol/tienda-ucjc-compra` | Daniel Molina Viton | `v0.4.9` | 2026-11-29 | Firmado (PR #15) · release conforme actual `v0.4.9` |
-| Datos A | `hansjeffas/tienda-ucjc-datos` | Hans Jefferson Arauco Sanchez | `v0.3.0` | 2026-11-29 | Firmado (PR #14) |
-| Datos B | `Juampee/ucjc-datos-alt2` | — | `v0.6.0` | | Pages con campus · falta PR de firma del equipo (antes del 14/12 12:00) |
+| Identidad A | `ucjc-ecommerce-identidad/tienda-ucjc-identidad` | Sebastián Blanco | `v0.2.11` | 2026-12-09 | Firmado (2026-12-09) |
+| Identidad B | `Juampee/ucjc-identidad-plus` | Juan Pedro Faba Prados | `v0.4.0` | 2026-12-09 | Firmado (2026-12-09) |
+| Descubrimiento A | `dani84mol/tienda-ucjc-descubrimiento` | Daniel Molina Viton | `v0.2.21` | 2026-12-09 | Firmado (2026-12-09) |
+| Descubrimiento B | `tienda-ucjc-compra/tienda-ucjc-descubrimiento-B` | Adrián Pingarrón | `v0.1.7` | 2026-12-09 | Firmado (2026-12-09) |
+| Descubrimiento C | `Juampee/descubrimiento-muy-mejorado` | Juan Pedro Faba Prados | `v0.3.0` | 2026-12-09 | Firmado (2026-12-09) |
+| Compra A | `tienda-ucjc-compra/tienda-ucjc-compra` | Adrián Pingarrón | `v0.2.2` | 2026-12-09 | Firmado (2026-12-09) |
+| Compra B | `ucjc-ecommerce-identidad/tienda-ucjc-compra-b` | Sebastián Blanco | `v0.3.2` | 2026-12-09 | Firmado (2026-12-09) |
+| Compra C | `dani84mol/tienda-ucjc-compra` | Daniel Molina Viton | `v0.4.9` | 2026-12-09 | Firmado (2026-12-09) |
+| Datos A | `hansjeffas/tienda-ucjc-datos` | Hans Jefferson Arauco Sanchez | `v0.3.0` | 2026-12-09 | Firmado (2026-12-09) |
+| Datos B | `Juampee/ucjc-datos-alt2` | Juan Pedro Faba Prados | `v0.6.0` | 2026-12-09 | Firmado (2026-12-09) |
 
 ## Estado del contrato
 
 - [ ] `propuesto`
-- [x] `firmado` — mesa del profesor 09/12/2026
+- [x] `firmado` — todos los grupos firmantes (2026-12-09)
 - [ ] `deprecado`
 
-> Contrato **firmado**. Permanencia: ver [`../eventos/PRACTICA-FINAL.md`](../eventos/PRACTICA-FINAL.md).  
-> Identidad B / Descubrimiento B / Descubrimiento C / Datos B: campus en Pages OK; falta la PR de firma del equipo antes del **14/12 12:00**.  
-> Descubrimiento B vuelve al shell en `v0.3.16` con `v0.1.7`.
+
+> Contrato **firmado**. Todas las variantes enchufadas figuran como firmantes.
+> Permanencia: ver [`../eventos/PRACTICA-FINAL.md`](../eventos/PRACTICA-FINAL.md).
 
 ## Historial
 
@@ -199,3 +199,4 @@ Una fila por variante. La release es el tag que demuestra la conformidad.
 - `2026-12-09` — Aclara logos de terceros con `currentColor` (peer-eval 30/11).
 - `2026-12-09` — Contrato **`firmado`** en mesa del profesor (cierre del bloque; contratos `v0.2.13`).
 - `2026-12-09` — Shell `v0.3.16`: Descubrimiento B vuelve (`v0.1.7` con campus). Las filas sin responsable no las firma el profesor (contratos `v0.2.14`).
+- `2026-12-09` — Todas las variantes firmantes (contratos `v0.2.15`).

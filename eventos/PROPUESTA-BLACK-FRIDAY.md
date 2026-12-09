@@ -1,4 +1,4 @@
-# Mesa de contratos — corte 09/12 (tag `v0.2.14`)
+# Mesa de contratos — corte 09/12 (tag `v0.2.15`)
 
 Shell: **`v0.3.16`**. Desc B vuelve con `v0.1.7`.
 
@@ -30,4 +30,4 @@ Mesa **14/12**: firmar o aparcar. No obligan permanencia hasta entonces.
 - `2026-11-23` — `campana` firmada.
 - `2026-11-25` — moneda / `@2` propuestos.
 - `2026-12-09` — Desc B fuera; moneda/`@2`/carrito/campus **firmados**; 4 contratos nuevos `propuesto`.
-- `2026-12-09` — Corrección (`v0.2.14`): carrito vuelve a `propuesto` (nadie lo implementaba); Desc B vuelve (`v0.1.7` cumplía desde 09:51); Compra C `v0.4.9` con `@2`.
+- `2026-12-09` — Corrección (`v0.2.15`): carrito vuelve a `propuesto` (nadie lo implementaba); Desc B vuelve (`v0.1.7` cumplía desde 09:51); Compra C `v0.4.9` con `@2`.

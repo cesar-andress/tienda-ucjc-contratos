@@ -80,19 +80,28 @@ Tras logout (F-FLU OK):
 
 ## Responsables que aprueban
 
-| Equipo | Rol | Nombre | Fecha | Firma |
+| Equipo | Rol | Nombre del responsable | Fecha | Firma / visto bueno |
 | --- | --- | --- | --- | --- |
-| Datos | Emisor | | | |
-| Identidad | Consumidor | | | |
-| Descubrimiento | Consumidor | | | |
-| Compra | Consumidor | | | |
+| Datos A | Emisor | Hans Jefferson Arauco Sanchez | 2026-12-09 | Firmante (2026-12-09; implementación pendiente en Pages) |
+| Datos B | Emisor | Juan Pedro Faba Prados | 2026-12-09 | Firmante (2026-12-09; implementación pendiente en Pages) |
+| Identidad A | Consumidor | Sebastián Blanco | 2026-12-09 | Firmante (2026-12-09; implementación pendiente en Pages) |
+| Identidad B | Consumidor | Juan Pedro Faba Prados | 2026-12-09 | Firmante (2026-12-09; implementación pendiente en Pages) |
+| Descubrimiento A | Consumidor | Daniel Molina Viton | 2026-12-09 | Firmante (2026-12-09; implementación pendiente en Pages) |
+| Descubrimiento B | Consumidor | Adrián Pingarrón | 2026-12-09 | Firmante (2026-12-09; implementación pendiente en Pages) |
+| Descubrimiento C | Consumidor | Juan Pedro Faba Prados | 2026-12-09 | Firmante (2026-12-09; implementación pendiente en Pages) |
+| Compra A | Consumidor | Adrián Pingarrón | 2026-12-09 | Firmante (2026-12-09; implementación pendiente en Pages) |
+| Compra B | Consumidor | Sebastián Blanco | 2026-12-09 | Firmante (2026-12-09; implementación pendiente en Pages) |
+| Compra C | Consumidor | Daniel Molina Viton | 2026-12-09 | Firmante (2026-12-09; implementación pendiente en Pages) |
+
 
 ## Estado del contrato
 
-- [x] `propuesto` — 09/12/2026 · mesa 14/12
+- [x] `propuesto` — firmantes de todos los grupos anotados (2026-12-09); mesa 14/12
 - [ ] `firmado`
 - [ ] `deprecado`
+
 
 ## Historial
 
 - `2026-12-09` — Propuesta del profesor (peer-eval F-FLU + eco punta a punta). Involucra a los cuatro equipos.
+- `2026-12-09` — Todos los grupos como firmantes anotados (v0.2.15).

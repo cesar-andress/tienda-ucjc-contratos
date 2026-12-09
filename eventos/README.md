@@ -1,6 +1,6 @@
 # Carpeta `eventos/`
 
-Tag del repo: **`v0.2.14`**. Shell mínimo: **`v0.3.16`**.
+Tag del repo: **`v0.2.15`**. Shell mínimo: **`v0.3.16`**. Todas las variantes figuran como firmantes.
 
 - Práctica final: [`PRACTICA-FINAL.md`](PRACTICA-FINAL.md)
 - Flujo mínimo: [`FLUJO-MINIMO.md`](FLUJO-MINIMO.md)

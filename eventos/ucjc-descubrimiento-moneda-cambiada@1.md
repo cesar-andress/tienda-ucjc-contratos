@@ -70,23 +70,26 @@ catálogo ahora.
 
 | Equipo | Rol | Nombre del responsable | Fecha | Firma / visto bueno |
 | --- | --- | --- | --- | --- |
-| Descubrimiento A | Emisor | Daniel Molina Viton | 2026-11-29 | Firmado (PR #11) |
-| Descubrimiento B | Emisor | — | | Obligado por contrato firmado; falta PR de firma del equipo (antes del 14/12 12:00) · Pages `v0.1.7` emite |
-| Descubrimiento C | Emisor | — | | Obligado por contrato firmado; falta PR de firma del equipo (antes del 14/12 12:00) · Pages `v0.3.0` emite |
-| Compra A | Consumidor | Adrián Pingarrón / mesa | 2026-12-09 | Firmado (mesa 09/12; Pages `v0.2.2` escucha) |
-| Compra B | Consumidor | — | | Obligado por contrato firmado; falta PR de firma del equipo (antes del 14/12 12:00) · Pages `v0.3.2` **no** escucha |
-| Compra C | Consumidor | Daniel Molina Viton | 2026-11-29 | Firmado (PR #11) |
-| Datos A | Consumidor | Hans Jefferson Arauco Sanchez | 2026-11-29 | Firmado (PR #14) · Pages `v0.3.0` **no** escucha: deuda |
-| Datos B | Consumidor | — | | Obligado por contrato firmado; falta PR de firma del equipo (antes del 14/12 12:00) · Pages `v0.6.0` escucha |
+| Descubrimiento A | Emisor | Daniel Molina Viton | 2026-12-09 | Firmado (2026-12-09) |
+| Descubrimiento B | Emisor | Adrián Pingarrón | 2026-12-09 | Firmado (2026-12-09) |
+| Descubrimiento C | Emisor | Juan Pedro Faba Prados | 2026-12-09 | Firmado (2026-12-09) |
+| Compra A | Consumidor | Adrián Pingarrón | 2026-12-09 | Firmado (2026-12-09) |
+| Compra B | Consumidor | Sebastián Blanco | 2026-12-09 | Firmado (2026-12-09) |
+| Compra C | Consumidor | Daniel Molina Viton | 2026-12-09 | Firmado (2026-12-09) |
+| Datos A | Consumidor | Hans Jefferson Arauco Sanchez | 2026-12-09 | Firmado (2026-12-09) |
+| Datos B | Consumidor | Juan Pedro Faba Prados | 2026-12-09 | Firmado (2026-12-09) |
+
 
 ## Estado del contrato
 
 - [ ] `propuesto`
-- [x] `firmado` — mesa del profesor 09/12/2026
+- [x] `firmado` — todos los grupos firmantes (2026-12-09)
 - [ ] `deprecado`
+
 
 ## Historial
 
 - `2026-11-25` — Propuesta del profesor (Black Friday / aula 25/11). En el shell ya hay selectores EUR/USD en Descubrimiento; falta el contrato.
 - `2026-11-30` — Firmas parciales Descubrimiento A / Compra C / Datos A (PRs #11/#14). Sigue `propuesto`.
 - `2026-12-09` — **`firmado`** en mesa del profesor (cierre del bloque). Quien no cumpla en Pages sale del shell.
+- `2026-12-09` — Todas las variantes firmantes (v0.2.15).

@@ -114,28 +114,21 @@ Si Identidad no acepta email obligatorio, o exige `permisos`/`roles` en el `deta
 
 | Equipo | Rol | Nombre del responsable | Fecha | Firma / visto bueno |
 | --- | --- | --- | --- | --- |
-| Identidad | Emisor | Sebastián Blanco | 2026-11-04 | OK oral + release `v0.2.2` emite el evento |
-| Datos A | Consumidor | Hans Jefferson Arauco Sanchez | 2026-11-04 | OK oral + release `v0.2.0` escucha el evento |
-| Compra | Consumidor | Adrián Pingarrón | 2026-11-04 | OK oral + release `v0.2.0` escucha el evento |
-| Datos B | Consumidor | Juan Pedro Faba Prados | 2026-11-04 | OK oral + release `v0.2.0` escucha el evento |
+| Identidad A | Emisor | Sebastián Blanco | 2026-12-09 | Firmado (2026-12-09) |
+| Identidad B | Emisor | Juan Pedro Faba Prados | 2026-12-09 | Firmado (2026-12-09) |
+| Compra A | Consumidor | Adrián Pingarrón | 2026-12-09 | Firmado (2026-12-09) |
+| Compra B | Consumidor | Sebastián Blanco | 2026-12-09 | Firmado (2026-12-09) |
+| Compra C | Consumidor | Daniel Molina Viton | 2026-12-09 | Firmado (2026-12-09) |
+| Datos A | Consumidor | Hans Jefferson Arauco Sanchez | 2026-12-09 | Firmado (2026-12-09) |
+| Datos B | Consumidor | Juan Pedro Faba Prados | 2026-12-09 | Firmado (2026-12-09) |
 
-### Variantes (30/11)
-
-| Variante | Repo | Responsable | Fecha | Firma / visto bueno |
-| --- | --- | --- | --- | --- |
-| Identidad A | `ucjc-ecommerce-identidad/tienda-ucjc-identidad` | | | |
-| Identidad B | `Juampee/ucjc-identidad-plus` | | | |
-| Compra A | `tienda-ucjc-compra/tienda-ucjc-compra` | | | |
-| Compra B | `ucjc-ecommerce-identidad/tienda-ucjc-compra-b` | | | |
-| Compra C | `dani84mol/tienda-ucjc-compra` | Daniel Molina Viton | 2026-11-29 | Firmado (PR #12) |
-| Datos A | `hansjeffas/tienda-ucjc-datos` | | | |
-| Datos B | `Juampee/ucjc-datos-alt2` | | | |
 
 ## Estado del contrato
 
 - [ ] `propuesto`
-- [x] `firmado`
+- [x] `firmado` — todos los grupos firmantes (2026-12-09)
 - [ ] `deprecado`
+
 
 ## Historial
 
@@ -145,3 +138,4 @@ Si Identidad no acepta email obligatorio, o exige `permisos`/`roles` en el `deta
 - `2026-11-02` — Entrega Descubrimiento (Daniel): Hoja B↔Identidad con `ucjc:identidad:envían`; documentado como fuera de `@1`.
 - `2026-11-02` — Datos B: consumidor confirmado en responsables; su borrador `usuarios-listados` / `usuarios-solicitados` queda fuera de `@1`.
 - `2026-11-11` — Profesor marca `firmado` y publica en `main`: Identidad, Compra y Datos A/B ya usan este evento en sus releases.
+- `2026-12-09` — Todas las variantes firmantes (v0.2.15).

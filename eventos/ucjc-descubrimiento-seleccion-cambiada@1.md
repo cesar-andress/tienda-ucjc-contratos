@@ -78,19 +78,28 @@ Ficha cerrada:
 
 ## Responsables que aprueban
 
-| Equipo | Rol | Nombre | Fecha | Firma |
+| Equipo | Rol | Nombre del responsable | Fecha | Firma / visto bueno |
 | --- | --- | --- | --- | --- |
-| Descubrimiento | Emisor | | | |
-| Identidad | Consumidor | | | |
-| Compra | Consumidor | | | |
-| Datos | Consumidor | | | |
+| Descubrimiento A | Emisor | Daniel Molina Viton | 2026-12-09 | Firmante (2026-12-09; implementación pendiente en Pages) |
+| Descubrimiento B | Emisor | Adrián Pingarrón | 2026-12-09 | Firmante (2026-12-09; implementación pendiente en Pages) |
+| Descubrimiento C | Emisor | Juan Pedro Faba Prados | 2026-12-09 | Firmante (2026-12-09; implementación pendiente en Pages) |
+| Identidad A | Consumidor | Sebastián Blanco | 2026-12-09 | Firmante (2026-12-09; implementación pendiente en Pages) |
+| Identidad B | Consumidor | Juan Pedro Faba Prados | 2026-12-09 | Firmante (2026-12-09; implementación pendiente en Pages) |
+| Compra A | Consumidor | Adrián Pingarrón | 2026-12-09 | Firmante (2026-12-09; implementación pendiente en Pages) |
+| Compra B | Consumidor | Sebastián Blanco | 2026-12-09 | Firmante (2026-12-09; implementación pendiente en Pages) |
+| Compra C | Consumidor | Daniel Molina Viton | 2026-12-09 | Firmante (2026-12-09; implementación pendiente en Pages) |
+| Datos A | Consumidor | Hans Jefferson Arauco Sanchez | 2026-12-09 | Firmante (2026-12-09; implementación pendiente en Pages) |
+| Datos B | Consumidor | Juan Pedro Faba Prados | 2026-12-09 | Firmante (2026-12-09; implementación pendiente en Pages) |
+
 
 ## Estado del contrato
 
-- [x] `propuesto` — 09/12/2026 · mesa 14/12
+- [x] `propuesto` — firmantes de todos los grupos anotados (2026-12-09); mesa 14/12
 - [ ] `firmado`
 - [ ] `deprecado`
+
 
 ## Historial
 
 - `2026-12-09` — Propuesta del profesor. Involucra a los cuatro equipos; material de usabilidad.
+- `2026-12-09` — Todos los grupos como firmantes anotados (v0.2.15).

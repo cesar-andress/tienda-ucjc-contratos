@@ -31,7 +31,7 @@ Nada más entra en el paquete «flujo mínimo `@1`». El resto de firmados (camp
 
 Además, para entrar en el shell: `remote.js` + `export default` + Pages HTTPS (ver contrato de carga del shell). Eso es **release**, no contrato.
 
-## Estado (09/12/2026) · tag contratos `v0.2.14` · shell `v0.3.16`
+## Estado (09/12/2026) · tag contratos `v0.2.15` · shell `v0.3.16`
 
 1. Los tres ficheros del flujo mínimo siguen **`firmado`**.
 2. También **`firmado`**: `campana-cambiada@1`, `pedido-confirmado@2`, `moneda-cambiada@1`, `presentacion-campus@1`.

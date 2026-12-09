@@ -104,25 +104,19 @@ Si Compra no acepta esta resolución, abrir Issue `conflicto` y **no** marcar el
 
 | Equipo | Rol | Nombre del responsable | Fecha | Firma / visto bueno |
 | --- | --- | --- | --- | --- |
-| Compra | Emisor | Adrián Pingarrón | 2026-11-04 | OK oral + release `v0.2.0` emite el evento |
-| Datos A | Consumidor | Hans Jefferson Arauco Sanchez | 2026-11-04 | OK oral + release `v0.2.0` escucha el evento |
-| Datos B | Consumidor | Juan Pedro Faba Prados | 2026-11-04 | OK oral + release `v0.2.0` escucha el evento |
+| Compra A | Emisor | Adrián Pingarrón | 2026-12-09 | Firmado (2026-12-09) |
+| Compra B | Emisor | Sebastián Blanco | 2026-12-09 | Firmado (2026-12-09) |
+| Compra C | Emisor | Daniel Molina Viton | 2026-12-09 | Firmado (2026-12-09) |
+| Datos A | Consumidor | Hans Jefferson Arauco Sanchez | 2026-12-09 | Firmado (2026-12-09) |
+| Datos B | Consumidor | Juan Pedro Faba Prados | 2026-12-09 | Firmado (2026-12-09) |
 
-### Variantes (30/11)
-
-| Variante | Repo | Responsable | Fecha | Firma / visto bueno |
-| --- | --- | --- | --- | --- |
-| Compra A | `tienda-ucjc-compra/tienda-ucjc-compra` | | | |
-| Compra B | `ucjc-ecommerce-identidad/tienda-ucjc-compra-b` | | | |
-| Compra C | `dani84mol/tienda-ucjc-compra` | Daniel Molina Viton | 2026-11-29 | Firmado (PR #7) |
-| Datos A | `hansjeffas/tienda-ucjc-datos` | | | |
-| Datos B | `Juampee/ucjc-datos-alt2` | | | |
 
 ## Estado del contrato
 
 - [ ] `propuesto`
-- [x] `firmado`
+- [x] `firmado` — todos los grupos firmantes (2026-12-09)
 - [ ] `deprecado`
+
 
 ## Historial
 
@@ -131,3 +125,4 @@ Si Compra no acepta esta resolución, abrir Issue `conflicto` y **no** marcar el
 - `2026-11-02` — Entrega Compra (Rodrigo / ZIP hojas A–C): Hoja B↔Datos con `añadir@1` + solo `pedidoID` mapeada a este contrato; el README del equipo ya estaba más cerca del canónico.
 - `2026-11-02` — Datos B (`ucjc-datos-alt2`): aparece como consumidor; su `pedido-creado@1` se mapea a este contrato.
 - `2026-11-11` — Profesor marca `firmado` y publica en `main`: implementaciones publicadas de Compra y Datos A/B usan ya este nombre y campos.
+- `2026-12-09` — Todas las variantes firmantes (v0.2.15).
