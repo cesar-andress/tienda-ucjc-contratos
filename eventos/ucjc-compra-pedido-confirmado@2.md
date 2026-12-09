@@ -29,11 +29,7 @@ Descubrimiento e Identidad no intervienen.
 
 Como el `@1`, pero el pedido lleva `moneda` y puede llevar `campaña`.
 
-Ojo: firmar el `@2` obliga a Compra y a las dos Datos a cambiar a la vez.
-Si preferís algo más suave, en clase podéis elegir el **cambio menor** del `@1`
-(ver `PROPUESTA-BLACK-FRIDAY.md`) en lugar de este fichero.
-
-Mientras esté `propuesto`, Compra sigue emitiendo el `@1`.
+Desde el **09/12** este contrato está **`firmado`**. Compra debe emitir `@2` (puede seguir emitiendo `@1` en paralelo). Datos debe consumir `@2`. Quien no lo cumpla en Pages sale del shell.
 
 ## Campos y tipos (`event.detail`)
 
@@ -82,19 +78,19 @@ Igual que en `@1`: `productoId`, `nombre`, `precio`, `cantidad` (todos obligator
 | Equipo | Rol | Nombre del responsable | Fecha | Firma / visto bueno |
 | --- | --- | --- | --- | --- |
 | Compra A | Emisor | Adrián Pingarrón | 2026-11-23 | OK (PR #6) · release `v0.2.2` emite `@1` y `@2` |
-| Compra B | Emisor | | | |
-| Compra C | Emisor | Daniel Molina Viton | 2026-11-29 | Firmado (PR #8) |
+| Compra B | Emisor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12; deuda: emitir `@2` en Pages o salir) |
+| Compra C | Emisor | Daniel Molina Viton | 2026-11-29 | Firmado (PR #8; deuda: Pages `0.4.7` aún sin `@2`) |
 | Datos A | Consumidor | Hans Jefferson Arauco Sanchez | 2026-11-23 | Firmado |
-| Datos B | Consumidor | | | |
+| Datos B | Consumidor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12; Pages `v0.6.0` escucha) |
 
 ## Estado del contrato
 
-- [x] `propuesto`
-- [ ] `firmado`
+- [ ] `propuesto`
+- [x] `firmado` — mesa del profesor 09/12/2026
 - [ ] `deprecado`
 
 ## Historial
 
 - `2026-11-23` — Propuesta del profesor (Black Friday).
-- `2026-11-30` — Firmas parciales (PRs #4/#6/#8). Sigue `propuesto`: el defecto del shell (Compra A) emite `@1`.
-- `2026-12-09` — Compra A `v0.2.2` en shell `v0.3.14` emite `@1`+`@2`. Contrato sigue `propuesto` (faltan firmas Compra B / Datos B).
+- `2026-11-30` — Firmas parciales (PRs #4/#6/#8).
+- `2026-12-09` — Compra A `v0.2.2` emite `@1`+`@2`. Contrato **`firmado`** en mesa del profesor.

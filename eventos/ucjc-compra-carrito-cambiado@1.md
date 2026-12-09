@@ -22,8 +22,8 @@ Nombre de fichero: `ucjc-compra-carrito-cambiado@1.md`
 ## Equipos consumidores
 
 - **Descubrimiento** — marca en catálogo / ficha qué productos ya están en el carrito (badge, estado «añadido»).
-- **Datos** (opcional) — si muestra un resumen o aviso de carrito pendiente.
-- **Identidad** — no interviene.
+- **Datos** — puede mostrar un resumen o aviso de carrito pendiente.
+- **Identidad** — puede avisar si hay carrito con sesión cerrada / recién abierta.
 
 ## Descripción
 
@@ -97,8 +97,8 @@ Carrito vacío (tras vaciar o tras confirmar pedido, si Compra limpia):
 | --- | --- |
 | Solo un contador `n` sin `lineas` | Descubrimiento no sabría *qué* productos marcar |
 | Meter quitar/cambiar en `anadir-al-carrito@2` | Mezcla petición (Desc→Compra) con estado (Compra→todos) |
-| Obligar a Identidad | El carrito no depende de la sesión en el flujo mínimo actual |
-| Incluir `moneda` aquí | Ya hay propuesta `moneda-cambiada@1`; no duplicar |
+| Identidad solo opcional en UI | Firmado con consumo opcional de aviso; no bloquea el flujo mínimo |
+| Incluir `moneda` aquí | Ya está `moneda-cambiada@1` firmado; no duplicar |
 
 ## Conflictos de aula y resolución
 
@@ -111,20 +111,23 @@ Carrito vacío (tras vaciar o tras confirmar pedido, si Compra limpia):
 
 | Equipo | Rol | Nombre del responsable | Fecha | Firma / visto bueno |
 | --- | --- | --- | --- | --- |
-| Compra A | Emisor | | | |
-| Compra B | Emisor | | | |
-| Compra C | Emisor | | | |
-| Descubrimiento A | Consumidor | | | |
-| Descubrimiento C | Consumidor | | | |
-| Datos A | Consumidor (opc.) | | | |
-| Datos B | Consumidor (opc.) | | | |
+| Compra A | Emisor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12) |
+| Compra B | Emisor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12) |
+| Compra C | Emisor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12) |
+| Descubrimiento A | Consumidor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12) |
+| Descubrimiento C | Consumidor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12) |
+| Datos A | Consumidor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12; opcional en UI) |
+| Datos B | Consumidor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12; opcional en UI) |
+| Identidad A | Consumidor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12; opcional: aviso carrito) |
+| Identidad B | Consumidor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12; opcional) |
 
 ## Estado del contrato
 
-- [x] `propuesto` — borrador del profesor (09/12); mesa 14/12: firmar o aparcar
-- [ ] `firmado`
+- [ ] `propuesto`
+- [x] `firmado` — mesa del profesor 09/12/2026
 - [ ] `deprecado`
 
 ## Historial
 
-- `2026-12-09` — Propuesta del profesor a partir del hueco documentado en `anadir-al-carrito@1` y del peer-eval 30/11 (mejor feedback de carrito / producto). Shell mínimo de referencia `v0.3.15`. No obligatorio para permanencia en el shell.
+- `2026-12-09` — Propuesta del profesor (peer-eval 30/11; eco Compra→Desc).
+- `2026-12-09` — **`firmado`** en mesa del profesor. Compra debe emitir; Descubrimiento debe poder reaccionar. Shell mínimo `v0.3.15`.

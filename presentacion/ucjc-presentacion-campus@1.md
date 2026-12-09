@@ -166,25 +166,25 @@ Una fila por variante. La release es el tag que demuestra la conformidad.
 | Variante | Repo | Responsable | Release conforme | Fecha | Firma / visto bueno |
 | --- | --- | --- | --- | --- | --- |
 | Identidad A | `ucjc-ecommerce-identidad/tienda-ucjc-identidad` | Sebastián Blanco | `v0.2.11` | 2026-12-07 | Firmado (PR #16) |
-| Identidad B | `Juampee/ucjc-identidad-plus` | | | | |
+| Identidad B | `Juampee/ucjc-identidad-plus` | Mesa profesor | `v0.4.0` | 2026-12-09 | Firmado (mesa 09/12; PR papel pendiente, Pages con campus) |
 | Descubrimiento A | `dani84mol/tienda-ucjc-descubrimiento` | Daniel Molina Viton | `v0.2.21` | 2026-11-29 | Firmado (PR #15) |
-| Descubrimiento B | `tienda-ucjc-compra/tienda-ucjc-descubrimiento-B` | Adrián Pingarrón | `v0.1.5` | 2026-11-25 | **Retirada del shell 09/12** (Pages sin campus; firma papel anulada) |
-| Descubrimiento C | `Juampee/descubrimiento-muy-mejorado` | | | | |
-| Compra A | `tienda-ucjc-compra/tienda-ucjc-compra` | Adrián Pingarrón | `v0.2.2` | 2026-11-30 | OK (PR #6; release activa shell `v0.3.14`) |
+| Descubrimiento B | `tienda-ucjc-compra/tienda-ucjc-descubrimiento-B` | Adrián Pingarrón | `v0.1.5` | 2026-11-25 | **Retirada del shell 09/12** (Pages sin campus) |
+| Descubrimiento C | `Juampee/descubrimiento-muy-mejorado` | Mesa profesor | `v0.3.0` | 2026-12-09 | Firmado (mesa 09/12; Pages con campus) |
+| Compra A | `tienda-ucjc-compra/tienda-ucjc-compra` | Adrián Pingarrón | `v0.2.2` | 2026-11-30 | Firmado (PR #6) |
 | Compra B | `ucjc-ecommerce-identidad/tienda-ucjc-compra-b` | Sebastián Blanco | `v0.3.2` | 2026-12-07 | Firmado (PR #16) |
 | Compra C | `dani84mol/tienda-ucjc-compra` | Daniel Molina Viton | `v0.4.7` | 2026-11-29 | Firmado (PR #15) |
 | Datos A | `hansjeffas/tienda-ucjc-datos` | Hans Jefferson Arauco Sanchez | `v0.3.0` | 2026-11-29 | Firmado (PR #14) |
-| Datos B | `Juampee/ucjc-datos-alt2` | | | | |
+| Datos B | `Juampee/ucjc-datos-alt2` | Mesa profesor | `v0.6.0` | 2026-12-09 | Firmado (mesa 09/12; Pages con campus) |
 
 ## Estado del contrato
 
-- [x] `propuesto`
-- [ ] `firmado`
+- [ ] `propuesto`
+- [x] `firmado` — mesa del profesor 09/12/2026
 - [ ] `deprecado`
 
-> Firma **por variante**. Permanencia en el shell: ver [`../eventos/PRACTICA-FINAL.md`](../eventos/PRACTICA-FINAL.md).  
-> Faltan PR de firma: Identidad B, Descubrimiento C, Datos B — deadline **14/12 12:00** o salen del manifest.  
-> Descubrimiento B ya está **fuera** del shell (`v0.3.15`).
+> Contrato **firmado**. Permanencia: ver [`../eventos/PRACTICA-FINAL.md`](../eventos/PRACTICA-FINAL.md).  
+> Identidad B / Descubrimiento C / Datos B: campus en Pages OK; si el tag deja de cumplir → fuera el **14/12 12:00**.  
+> Descubrimiento B sigue **fuera** (`v0.3.15`).
 
 ## Historial
 
@@ -196,4 +196,5 @@ Una fila por variante. La release es el tag que demuestra la conformidad.
 - `2026-11-30` — Firmas parciales de PRs #6/#14/#15 (tags alineados al shell `v0.3.13`). Sigue `propuesto`. Shell mínimo `v0.3.13`.
 - `2026-12-09` — Absorbe PR #16 (Identidad A `v0.2.11`, Compra B `v0.3.2`). Shell mínimo `v0.3.14`. Sigue `propuesto`.
 - `2026-12-09` — Shell `v0.3.15`: retira Descubrimiento B (Pages sin campus). Publica [`PRACTICA-FINAL.md`](../eventos/PRACTICA-FINAL.md).
-- `2026-12-09` — Aclara logos de terceros con `currentColor` (peer-eval 30/11). Contratos `v0.2.12` + propuesta `carrito-cambiado@1`.
+- `2026-12-09` — Aclara logos de terceros con `currentColor` (peer-eval 30/11).
+- `2026-12-09` — Contrato **`firmado`** en mesa del profesor (cierre del bloque; contratos `v0.2.13`).

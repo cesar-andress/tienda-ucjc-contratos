@@ -71,21 +71,22 @@ catálogo ahora.
 | Equipo | Rol | Nombre del responsable | Fecha | Firma / visto bueno |
 | --- | --- | --- | --- | --- |
 | Descubrimiento A | Emisor | Daniel Molina Viton | 2026-11-29 | Firmado (PR #11) |
-| Descubrimiento B | Emisor | | | |
-| Descubrimiento C | Emisor | | | |
-| Compra A | Consumidor | | | |
-| Compra B | Consumidor | | | |
+| Descubrimiento B | Emisor | — | 2026-12-09 | Fuera del shell; no firma activa |
+| Descubrimiento C | Emisor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12; Pages `v0.3.0` ya emite) |
+| Compra A | Consumidor | Adrián Pingarrón / mesa | 2026-12-09 | Firmado (mesa 09/12; Pages `v0.2.2` escucha) |
+| Compra B | Consumidor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12; deuda: escuchar en Pages o salir) |
 | Compra C | Consumidor | Daniel Molina Viton | 2026-11-29 | Firmado (PR #11) |
-| Datos A | Consumidor | Hans Jefferson Arauco Sanchez | 2026-11-29 | Firmado (PR #14) |
-| Datos B | Consumidor | | | |
+| Datos A | Consumidor | Hans Jefferson Arauco Sanchez | 2026-11-29 | Firmado (PR #14; deuda: escuchar en Pages o salir) |
+| Datos B | Consumidor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12; Pages `v0.6.0` escucha) |
 
 ## Estado del contrato
 
-- [x] `propuesto`
-- [ ] `firmado`
+- [ ] `propuesto`
+- [x] `firmado` — mesa del profesor 09/12/2026
 - [ ] `deprecado`
 
 ## Historial
 
 - `2026-11-25` — Propuesta del profesor (Black Friday / aula 25/11). En el shell ya hay selectores EUR/USD en Descubrimiento; falta el contrato.
 - `2026-11-30` — Firmas parciales Descubrimiento A / Compra C / Datos A (PRs #11/#14). Sigue `propuesto`.
+- `2026-12-09` — **`firmado`** en mesa del profesor (cierre del bloque). Quien no cumpla en Pages sale del shell.

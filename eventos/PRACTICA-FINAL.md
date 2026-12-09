@@ -1,62 +1,71 @@
 # Práctica final · cierre Tienda UCJC (14/12–16/12)
 
 Documento del profesor. Shell mínimo de referencia: **`v0.3.15`**.  
-Contratos repo tag: **`v0.2.12`**.
+Contratos repo tag: **`v0.2.13`**.
 
 ## Regla de permanencia en el shell
 
 Una variante **solo** sigue en el `manifest.json` si cumple **todo** esto en el tag HTTPS del manifest (no en `main`):
 
-1. **Contratos firmados** de su rol (flujo mínimo `@1` + `campana-cambiada@1` cuando aplica).
-2. **`presentacion-campus@1` en código**: usa `--ucjc-*` (con reserva) y comprueba / usa `ucjcCampus` según el contrato.
-3. **Papel alineado con Pages**: si el fichero de contratos dice que emitís `@2` u otro evento, el `remote.js` del tag tiene que hacerlo.
+1. **Contratos firmados** de su rol (tabla abajo).
+2. **`presentacion-campus@1` en código** (`--ucjc-*` + `ucjcCampus`) — contrato **firmado**.
+3. **Papel = Pages**: si firmáis un evento, el `remote.js` del tag lo emite o escucha de verdad.
 
-Si no: **se quita del shell**. Ya retirado el 09/12: **Descubrimiento B** `v0.1.5` (sin campus en Pages).
+Si no: **se quita del shell**. Ya retirado el 09/12: **Descubrimiento B**.
+
+## Contratos firmados (09/12)
+
+| Evento / contrato | Emisor | Consumidores |
+| --- | --- | --- |
+| `sesion-cambiada@1` | Identidad | Compra, Datos |
+| `anadir-al-carrito@1` | Descubrimiento | Compra |
+| `pedido-confirmado@1` | Compra | Datos |
+| `campana-cambiada@1` | Descubrimiento | Compra, Datos |
+| `pedido-confirmado@2` | Compra | Datos |
+| `moneda-cambiada@1` | Descubrimiento | Compra, Datos |
+| `carrito-cambiado@1` | Compra | Descubrimiento, Datos, Identidad |
+| `presentacion-campus@1` | Shell (impuesto) | Todas las variantes |
 
 ## Aviso (deadline **lunes 14/12 12:00**)
 
-Sin PR de firma limpia en `presentacion-campus@1` (o evidencia Pages equivalente absorbida por el profesor), salen del shell:
+Sin evidencia Pages de los firmados de su rol + campus, salen:
 
-| Variante | Tag ahora | Qué falta |
+| Variante | Tag | Riesgo principal |
 | --- | --- | --- |
-| Identidad B | `0.4.0` | PR firma campus |
-| Descubrimiento C | `0.3.0` | PR firma campus |
-| Datos B | `0.6.0` | PR firma campus |
+| Identidad B | `0.4.0` | Campus / preferencias |
+| Descubrimiento C | `0.3.0` | Campus + moneda + selección |
+| Datos B | `0.6.0` | Campus + F-FLU + lista-pedidos |
+| Compra B | `0.3.2` | Moneda + `@2` + carrito |
+| Compra C | `0.4.7` | `@2` en Pages (hoy no) |
+| Datos A | `0.3.0` | Moneda |
 
-Descubrimiento B solo vuelve si publica un tag con campus real y el profesor lo reenchufa.
+Descubrimiento B solo vuelve con tag campus real y reenchufe del profesor.
+
+## Propuestos nuevos (semana que viene · involucran a los 4)
+
+No obligan permanencia hoy. Mesa 14/12: firmar o aparcar.
+
+| Evento | Emisor | Los cuatro |
+| --- | --- | --- |
+| [`preferencias-cambiadas@1`](ucjc-identidad-preferencias-cambiadas@1.md) | Identidad | Sí |
+| [`lista-pedidos-cambiada@1`](ucjc-datos-lista-pedidos-cambiada@1.md) | Datos | Sí |
+| [`checkout-iniciado@1`](ucjc-compra-checkout-iniciado@1.md) | Compra | Sí |
+| [`seleccion-cambiada@1`](ucjc-descubrimiento-seleccion-cambiada@1.md) | Descubrimiento | Sí |
 
 ## Qué cuenta la semana que viene
 
 ### Lunes 14/12 · S25 · Usabilidad
 
-- Objeto: la tienda en vivo con las variantes **que sigan** en el shell.
-- 3 tareas cronometradas × 2 variantes (de la misma pieza o defecto vs alternativa).
-- Entregable de aula: hoja de tiempos + 3 hallazgos priorizados (no «me gusta»).
-- **Propuesta nueva** para complejidad de producto: [`carrito-cambiado@1`](ucjc-compra-carrito-cambiado@1.md) (Compra emite estado del carrito; Descubrimiento puede marcar «ya en carrito»). No es obligatorio para permanecer; sí es material de mesa / portfolio.
+- Variantes que **sigan** tras el corte 12:00.
+- 3 tareas cronometradas × 2 variantes.
+- Ideal: observar eco de carrito / checkout / lista de pedidos (firmados + propuestos).
 
-### Miércoles 16/12 · S26 · Portfolio (cierre)
+### Miércoles 16/12 · S26 · Portfolio
 
-Una página por variante que siga enchufada:
-
-| Campo | Contenido |
-| --- | --- |
-| Tag + URL `remote.js` | Las del manifest ese día |
-| Contratos firmados que cumplís | Nombres exactos |
-| Propuestos | Firmados esa semana **o** aparcados por escrito |
-| Deuda honesta | Una frase; sin inventar firmas |
-
-## Eventos aún `propuesto`
-
-| Evento | ¿Obliga a permanecer? |
-| --- | --- |
-| `pedido-confirmado@2` | No (salvo que vuestro papel diga que ya lo cumplís) |
-| `moneda-cambiada@1` | No (igual) |
-| **`carrito-cambiado@1`** (nuevo 09/12) | No — mesa 14/12: firmar o aparcar |
-
-Antes del 16/12: se firman en mesa o se aparcan. Sin medias tintas.
+Tag + URL + contratos firmados que cumplís + propuestos firmados o aparcados + una deuda honesta.
 
 ## Cómo pedir reentrada / firma
 
-1. Fork → PR solo con filas de responsables (sin deprecar contratos ajenos).
-2. Tag Pages con `…/vX.Y.Z/remote.js` en 200.
-3. El profesor absorbe en `main` (sin merge que meta coautores) y, si procede, sube el shell.
+1. Fork → PR solo con filas de responsables.
+2. Tag Pages con `remote.js` en 200.
+3. El profesor absorbe en `main` (sin coautores de herramientas) y, si procede, sube el shell.
