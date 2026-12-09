@@ -97,7 +97,7 @@ Carrito vacío (tras vaciar o tras confirmar pedido, si Compra limpia):
 | --- | --- |
 | Solo un contador `n` sin `lineas` | Descubrimiento no sabría *qué* productos marcar |
 | Meter quitar/cambiar en `anadir-al-carrito@2` | Mezcla petición (Desc→Compra) con estado (Compra→todos) |
-| Identidad solo opcional en UI | Firmado con consumo opcional de aviso; no bloquea el flujo mínimo |
+| Identidad solo opcional en UI | Consumo opcional de aviso; no bloquea el flujo mínimo |
 | Incluir `moneda` aquí | Ya está `moneda-cambiada@1` firmado; no duplicar |
 
 ## Conflictos de aula y resolución
@@ -111,23 +111,25 @@ Carrito vacío (tras vaciar o tras confirmar pedido, si Compra limpia):
 
 | Equipo | Rol | Nombre del responsable | Fecha | Firma / visto bueno |
 | --- | --- | --- | --- | --- |
-| Compra A | Emisor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12) |
-| Compra B | Emisor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12) |
-| Compra C | Emisor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12) |
-| Descubrimiento A | Consumidor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12) |
-| Descubrimiento C | Consumidor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12) |
-| Datos A | Consumidor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12; opcional en UI) |
-| Datos B | Consumidor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12; opcional en UI) |
-| Identidad A | Consumidor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12; opcional: aviso carrito) |
-| Identidad B | Consumidor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12; opcional) |
+| Compra A | Emisor | | | |
+| Compra B | Emisor | | | |
+| Compra C | Emisor | | | |
+| Descubrimiento A | Consumidor | | | |
+| Descubrimiento B | Consumidor | | | |
+| Descubrimiento C | Consumidor | | | |
+| Datos A | Consumidor (opcional en UI) | | | |
+| Datos B | Consumidor (opcional en UI) | | | |
+| Identidad A | Consumidor (opcional: aviso) | | | |
+| Identidad B | Consumidor (opcional: aviso) | | | |
 
 ## Estado del contrato
 
-- [ ] `propuesto`
-- [x] `firmado` — mesa del profesor 09/12/2026
+- [x] `propuesto` — mesa 14/12: firmar o aparcar
+- [ ] `firmado`
 - [ ] `deprecado`
 
 ## Historial
 
 - `2026-12-09` — Propuesta del profesor (peer-eval 30/11; eco Compra→Desc).
-- `2026-12-09` — **`firmado`** en mesa del profesor. Compra debe emitir; Descubrimiento debe poder reaccionar. Shell mínimo `v0.3.15`.
+- `2026-12-09` — Marcado `firmado` por error (v0.2.13) sin ninguna implementación en Pages.
+- `2026-12-09` — **Vuelve a `propuesto`** (v0.2.14): no obliga permanencia. Mesa 14/12: firmar o aparcar con demo en Pages.

@@ -1,15 +1,14 @@
-# Mesa de contratos — corte 09/12 (tag `v0.2.13`)
+# Mesa de contratos — corte 09/12 (tag `v0.2.14`)
 
-Shell: **`v0.3.15`**. Desc B **fuera**.
+Shell: **`v0.3.16`**. Desc B vuelve con `v0.1.7`.
 
 ## Firmados hoy (antes estaban `propuesto`)
 
 | Contrato | Notas |
 | --- | --- |
 | `campana-cambiada@1` | Ya firmado desde 23/11 |
-| `pedido-confirmado@2` | Firmado mesa 09/12 · Compra C debe publicar `@2` en Pages |
+| `pedido-confirmado@2` | Firmado mesa 09/12 · Compra C ya lo emite en `v0.4.9`; Compra B debe emitirlo |
 | `moneda-cambiada@1` | Firmado mesa 09/12 · Compra B / Datos A: escuchar o salir |
-| `carrito-cambiado@1` | Firmado mesa 09/12 · Compra emite; Desc/Datos/Id consumen |
 | `presentacion-campus@1` | Firmado mesa 09/12 · logos `currentColor` |
 
 El `@1` de pedido **sigue** vigente (Compra puede emitir `@1` y `@2`).
@@ -22,6 +21,7 @@ El `@1` de pedido **sigue** vigente (Compra puede emitir `@1` y `@2`).
 | `lista-pedidos-cambiada@1` | Datos | Eco F-FLU + «N pedidos» |
 | `checkout-iniciado@1` | Compra | Antes del pedido confirmado |
 | `seleccion-cambiada@1` | Descubrimiento | Ficha abierta → resto |
+| `carrito-cambiado@1` | Compra | Estado del carrito → Desc/Datos/Id (propuesto 09/12) |
 
 Mesa **14/12**: firmar o aparcar. No obligan permanencia hasta entonces.
 
@@ -30,3 +30,4 @@ Mesa **14/12**: firmar o aparcar. No obligan permanencia hasta entonces.
 - `2026-11-23` — `campana` firmada.
 - `2026-11-25` — moneda / `@2` propuestos.
 - `2026-12-09` — Desc B fuera; moneda/`@2`/carrito/campus **firmados**; 4 contratos nuevos `propuesto`.
+- `2026-12-09` — Corrección (`v0.2.14`): carrito vuelve a `propuesto` (nadie lo implementaba); Desc B vuelve (`v0.1.7` cumplía desde 09:51); Compra C `v0.4.9` con `@2`.

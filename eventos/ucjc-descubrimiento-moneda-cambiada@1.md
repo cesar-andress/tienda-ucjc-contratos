@@ -71,13 +71,13 @@ catálogo ahora.
 | Equipo | Rol | Nombre del responsable | Fecha | Firma / visto bueno |
 | --- | --- | --- | --- | --- |
 | Descubrimiento A | Emisor | Daniel Molina Viton | 2026-11-29 | Firmado (PR #11) |
-| Descubrimiento B | Emisor | — | 2026-12-09 | Fuera del shell; no firma activa |
-| Descubrimiento C | Emisor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12; Pages `v0.3.0` ya emite) |
+| Descubrimiento B | Emisor | — | | Obligado por contrato firmado; falta PR de firma del equipo (antes del 14/12 12:00) · Pages `v0.1.7` emite |
+| Descubrimiento C | Emisor | — | | Obligado por contrato firmado; falta PR de firma del equipo (antes del 14/12 12:00) · Pages `v0.3.0` emite |
 | Compra A | Consumidor | Adrián Pingarrón / mesa | 2026-12-09 | Firmado (mesa 09/12; Pages `v0.2.2` escucha) |
-| Compra B | Consumidor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12; deuda: escuchar en Pages o salir) |
+| Compra B | Consumidor | — | | Obligado por contrato firmado; falta PR de firma del equipo (antes del 14/12 12:00) · Pages `v0.3.2` **no** escucha |
 | Compra C | Consumidor | Daniel Molina Viton | 2026-11-29 | Firmado (PR #11) |
-| Datos A | Consumidor | Hans Jefferson Arauco Sanchez | 2026-11-29 | Firmado (PR #14; deuda: escuchar en Pages o salir) |
-| Datos B | Consumidor | Mesa profesor | 2026-12-09 | Firmado (mesa 09/12; Pages `v0.6.0` escucha) |
+| Datos A | Consumidor | Hans Jefferson Arauco Sanchez | 2026-11-29 | Firmado (PR #14) · Pages `v0.3.0` **no** escucha: deuda |
+| Datos B | Consumidor | — | | Obligado por contrato firmado; falta PR de firma del equipo (antes del 14/12 12:00) · Pages `v0.6.0` escucha |
 
 ## Estado del contrato
 

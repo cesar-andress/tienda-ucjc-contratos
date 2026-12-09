@@ -1,6 +1,6 @@
 # Carpeta `eventos/`
 
-Tag del repo: **`v0.2.13`**. Shell mínimo: **`v0.3.15`**.
+Tag del repo: **`v0.2.14`**. Shell mínimo: **`v0.3.16`**.
 
 - Práctica final: [`PRACTICA-FINAL.md`](PRACTICA-FINAL.md)
 - Flujo mínimo: [`FLUJO-MINIMO.md`](FLUJO-MINIMO.md)
@@ -16,11 +16,10 @@ Tag del repo: **`v0.2.13`**. Shell mínimo: **`v0.3.15`**.
 | `ucjc:descubrimiento:campana-cambiada@1` | [`ucjc-descubrimiento-campana-cambiada@1.md`](ucjc-descubrimiento-campana-cambiada@1.md) |
 | `ucjc:compra:pedido-confirmado@2` | [`ucjc-compra-pedido-confirmado@2.md`](ucjc-compra-pedido-confirmado@2.md) |
 | `ucjc:descubrimiento:moneda-cambiada@1` | [`ucjc-descubrimiento-moneda-cambiada@1.md`](ucjc-descubrimiento-moneda-cambiada@1.md) |
-| `ucjc:compra:carrito-cambiado@1` | [`ucjc-compra-carrito-cambiado@1.md`](ucjc-compra-carrito-cambiado@1.md) |
 
 Presentación (firmada): [`../presentacion/ucjc-presentacion-campus@1.md`](../presentacion/ucjc-presentacion-campus@1.md).
 
-## Propuestos (los cuatro equipos)
+## Propuestos (mesa 14/12)
 
 | Evento | Emisor | Fichero |
 | --- | --- | --- |
@@ -28,6 +27,7 @@ Presentación (firmada): [`../presentacion/ucjc-presentacion-campus@1.md`](../pr
 | `lista-pedidos-cambiada@1` | Datos | [`ucjc-datos-lista-pedidos-cambiada@1.md`](ucjc-datos-lista-pedidos-cambiada@1.md) |
 | `checkout-iniciado@1` | Compra | [`ucjc-compra-checkout-iniciado@1.md`](ucjc-compra-checkout-iniciado@1.md) |
 | `seleccion-cambiada@1` | Descubrimiento | [`ucjc-descubrimiento-seleccion-cambiada@1.md`](ucjc-descubrimiento-seleccion-cambiada@1.md) |
+| `carrito-cambiado@1` | Compra | [`ucjc-compra-carrito-cambiado@1.md`](ucjc-compra-carrito-cambiado@1.md) |
 
 ## Permanencia
 
