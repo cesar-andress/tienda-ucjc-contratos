@@ -1,64 +1,73 @@
-# Black Friday — mesa de hoy (25/11/2026) → demo 27/11
+# Black Friday / moneda / `@2` — estado tras el corte 09/12
 
-`campana-cambiada@1` ya está **`firmado`**.  
-Siguen en **`propuesto`** (hoy se decide): `pedido-confirmado@2` y **`moneda-cambiada@1`** (nuevo).
+Documento vivo de la mesa. Corte shell actual: **`v0.3.14`**. Contratos: **`v0.2.10`**.
 
-El flujo mínimo (`@1`) no se borra.
+`campana-cambiada@1` está **`firmado`**.  
+Siguen **`propuesto`**: `pedido-confirmado@2` y `moneda-cambiada@1`.  
+`presentacion-campus@1` sigue **`propuesto`** (faltan Identidad B, Descubrimiento C, Datos B).
 
-## Quién toca qué
+El flujo mínimo (`@1`) **no se borra**.
 
-| Equipo | Campaña (firmado) | Pedido `@2` | Moneda (nuevo) |
+## Quién toca qué (papel)
+
+| Equipo | Campaña (firmado) | Pedido `@2` | Moneda |
 | --- | --- | --- | --- |
 | Identidad | No | No | No |
 | Descubrimiento | Emite | No | Emite |
 | Compra | Escucha | Emite `@2` | Escucha |
 | Datos A / B | Escuchan | Escuchan `@2` | Opcional |
 
+## Realidad en Pages (09/12)
+
+| Variante | `campana` | `moneda` | pedido `@1` | pedido `@2` | campus tokens |
+| --- | --- | --- | --- | --- | --- |
+| Desc A `0.2.21` | emite | emite | — | — | sí |
+| Desc B `0.1.5` | emite | **no** | — | — | **no** |
+| Desc C `0.3.0` | emite | emite | — | — | sí |
+| Compra A `0.2.2` | escucha | escucha | emite | emite | sí |
+| Compra B `0.3.2` | escucha | **no** | emite | **no** | sí |
+| Compra C `0.4.7` | escucha | escucha | emite | **no** (papel decía sí) | sí |
+| Datos A `0.3.0` | escucha | **no** | escucha | escucha | sí |
+| Datos B `0.6.0` | escucha | escucha | escucha | escucha | sí |
+
 ## 1 — `campana-cambiada@1` · **firmado**
 
-[`ucjc-descubrimiento-campana-cambiada@1.md`](ucjc-descubrimiento-campana-cambiada@1.md)
-
-Para el viernes: Compra y Datos A/B deben **escucharlo** de verdad (banner / etiqueta).  
-Si no lo escucháis, el contrato firmado no se nota en la tienda.
+Ya no es decisión. Quien no lo note en UI tiene deuda de producto, no de contrato.
 
 ## 2 — `pedido-confirmado@2` · **propuesto**
 
 [`ucjc-compra-pedido-confirmado@2.md`](ucjc-compra-pedido-confirmado@2.md)
 
-Elegid **una** en clase:
-
 | Opción | Esfuerzo | Qué pasa |
 | --- | --- | --- |
-| Firmar el `@2` | Alto | Compra emite `@2` con `moneda` (+ `campaña` opcional); Datos escuchan `@2`. El `@1` **sigue** hasta que Digáis lo contrario. |
-| Cambio menor en el `@1` | Bajo | No hay `@2`. En el `@1` se añaden `moneda` y `campaña` **opcionales**. |
-| Aparcar | Ninguno | Seguimos solo con euros y `@1`. |
+| Firmar el `@2` | Alto | Hace falta emisor limpio en Pages (Compra A ya emite; Compra C debe publicar release con `@2` o retirar firma) + consumidor Datos B en papel |
+| Aparcar | Ninguno | Seguimos con `@1`. Compra A puede seguir emitiendo `@2` en paralelo sin contrato firmado |
 
-**Ojo PR #3 (Adrián):** no mergear tal cual. Quiere firmar `@2` (bien) pero marca `sesion-cambiada@1` como deprecado en el README (mal: eso es Identidad).
+**Ojo PR #3 (Adrián):** no mergear. Quiere `@2` (bien) pero depreca `sesion-cambiada@1` en el README (mal).
 
-Firmas ya en el fichero: Datos A (Hans). Faltan Compra (emisor limpio) y Datos B.
-
-## 3 — `moneda-cambiada@1` · **propuesto · nuevo hoy**
+## 3 — `moneda-cambiada@1` · **propuesto**
 
 [`ucjc-descubrimiento-moneda-cambiada@1.md`](ucjc-descubrimiento-moneda-cambiada@1.md)
 
-En el shell (corte `v0.3.12`) Descubrimiento A/B ya cambian EUR/USD (y Compra C habla de libras).  
-Sin este contrato, Compra no se entera de la moneda del catálogo.
-
 | Opción | Esfuerzo | Qué pasa |
 | --- | --- | --- |
-| Firmar hoy | Medio | Descubrimiento emite; Compra escucha (carrito / checkout). |
-| Aparcar | Ninguno | Cada pieza sigue con su moneda local; el pedido puede mentir. |
+| Firmar con emisores A/C | Medio | Declara oficiales Desc A y C; Desc B fuera hasta release |
+| Esperar a Desc B | Alto | Desc B debe emitir de verdad |
+| Aparcar | Ninguno | Cada pieza con moneda local; el pedido puede mentir |
 
-## Orden de la mesa (25/11)
+## 4 — Calendario de decisión (cierre del bloque)
 
-1. Demo rápida del shell `v0.3.12` (A/B/C).
-2. Recordar: `campana-cambiada@1` firmado → ¿quién ya escucha?
-3. Decidir `@2` / cambio menor / aparcar.
-4. Decidir `moneda-cambiada@1` sí / no.
-5. Encargo viernes 27/11: solo lo **firmado** hoy cuenta en la demo.
+| Fecha | Qué decidir / entregar |
+| --- | --- | --- |
+| **09/12** | Mesa corta: firmar o aparcar `moneda` / `@2`; encargo a rezagados de firma campus |
+| **14/12 12:00** | Deadline alumnos (§6.2 de `estado-y-planificacion.md`) |
+| **14/12 aula** | Usabilidad sobre la tienda; revisar si hay tags nuevos que enchufar |
+| **16/12** | Portfolio: lo firmado cuenta; lo propuesto se declara aparcado o pendiente |
 
 ## Historial
 
 - `2026-11-23` — A y B en `propuesto`; Identidad fuera; A simplificada.
-- `2026-11-23` — A (`campana-cambiada@1`) → **`firmado`** (merge PR #1 · Daniel Molina / Descubrimiento).
-- `2026-11-25` — Mesa de aula: añadir `moneda-cambiada@1`; aviso PR #3; shell `v0.3.12`.
+- `2026-11-23` — `campana-cambiada@1` → **`firmado`** (PR #1 · Daniel Molina / Descubrimiento).
+- `2026-11-25` — Mesa: añadir `moneda-cambiada@1`; aviso PR #3.
+- `2026-11-30` — Defensa / firmas parciales; shell `v0.3.13`.
+- `2026-12-09` — Shell `v0.3.14`; radiografía Pages; Compra C sin `@2` en remote; Desc B sin campus; planificación cierre 14–16/12.

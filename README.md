@@ -14,7 +14,7 @@ Repositorio central de **contratos** de la práctica **Tienda UCJC** (Desarrollo
 | Firmados | Flujo mínimo `@1` + [`campana-cambiada@1`](eventos/ucjc-descubrimiento-campana-cambiada@1.md) |
 | Propuestos (eventos) | [`pedido-confirmado@2`](eventos/ucjc-compra-pedido-confirmado@2.md) · [`moneda-cambiada@1`](eventos/ucjc-descubrimiento-moneda-cambiada@1.md) |
 | Propuesto (presentación) | [`presentacion-campus@1`](presentacion/ucjc-presentacion-campus@1.md) — faltan Identidad B, Descubrimiento C, Datos B |
-| Mesa BF | [`PROPUESTA-BLACK-FRIDAY.md`](eventos/PROPUESTA-BLACK-FRIDAY.md) |
+| Mesa BF / cierre | [`PROPUESTA-BLACK-FRIDAY.md`](eventos/PROPUESTA-BLACK-FRIDAY.md) · hub `estado-y-planificacion.md` (09–16/12) |
 | Shell | Tag **`v0.3.14`** · https://cesar-andress.github.io/tienda-ucjc-shell/ |
 | PRs | Firmas absorbidas en `main` (`v0.2.10`). Cerrar a mano: **rechazar** #3 #6 · **obsoleto** shell #2 · **superados** #4 #5 #7 #8 #9 #10 #11 #12 #14 #15 #16 |
 
