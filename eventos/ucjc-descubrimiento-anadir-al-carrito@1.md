@@ -26,7 +26,7 @@ Nombre de fichero: `ucjc-descubrimiento-anadir-al-carrito@1.md`
 ## Descripción
 
 Descubrimiento emite este evento cuando el usuario elige un producto del catálogo / ficha para meterlo en el carrito.  
-Compra lo escucha y actualiza el carrito local. El anuncio del **estado** del carrito hacia el resto de piezas es otro contrato: [`ucjc-compra-carrito-cambiado@1.md`](ucjc-compra-carrito-cambiado@1.md) (ahora `propuesto`).
+Compra lo escucha y actualiza el carrito local. El anuncio del **estado** del carrito hacia el resto de piezas es otro contrato: [`ucjc-compra-carrito-cambiado@1.md`](ucjc-compra-carrito-cambiado@1.md) (ahora `firmado`).
 
 ## Campos y tipos (`event.detail`)
 
