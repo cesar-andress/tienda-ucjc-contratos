@@ -94,8 +94,8 @@ Ficha cerrada:
 
 ## Estado del contrato
 
-- [x] `propuesto` — firmantes de todos los grupos anotados (2026-12-09); mesa 14/12
-- [ ] `firmado`
+- [ ] `propuesto`
+- [x] `firmado` — 09/12/2026 · obligatorio en Pages desde el **lunes 14/12 a las 12:00**
 - [ ] `deprecado`
 
 
@@ -103,3 +103,4 @@ Ficha cerrada:
 
 - `2026-12-09` — Propuesta del profesor. Involucra a los cuatro equipos; material de usabilidad.
 - `2026-12-09` — Todos los grupos como firmantes anotados (v0.2.15).
+- `2026-12-09` — **`firmado`** (v0.2.16): obligatorio para todas las variantes en su versión publicada antes del lunes 14/12 12:00. Escuchar = reaccionar de forma visible.

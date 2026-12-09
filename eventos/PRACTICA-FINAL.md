@@ -1,20 +1,17 @@
 # Práctica final · cierre Tienda UCJC (14/12–16/12)
 
-Documento del profesor. Shell mínimo de referencia: **`v0.3.16`**.  
-Contratos repo tag: **`v0.2.15`** (todos los grupos firmantes).
+Documento del profesor. Shell de referencia: **`v0.3.16`** · contratos **`v0.2.16`**.
 
 ## Regla de permanencia en el shell
 
-Una variante **solo** sigue en el `manifest.json` si cumple **todo** esto en el tag HTTPS del manifest (no en `main`):
+Una variante **solo** sigue en el `manifest.json` si cumple **todo** esto en la versión publicada que carga el shell (no en `main`):
 
-1. **Contratos firmados** de su rol (tabla abajo).
-2. **`presentacion-campus@1` en código** (`--ucjc-*` + `ucjcCampus`): contrato **firmado**.
-3. **Papel = Pages**: si firmáis un evento, el `remote.js` del tag lo emite o escucha de verdad.
-4. **Release inmutable**: un tag publicado no se reescribe. Si hay que arreglar algo, se publica otro tag.
+1. **Contratos firmados** de su rol: los de hoy y los cinco nuevos (tablas abajo).
+2. **`presentacion-campus@1`** en código (`--ucjc-*` + `ucjcCampus` + logos `currentColor`).
+3. **Papel = Pages**: lo firmado lo hace el `remote.js` de esa versión.
+4. **Release inmutable**: un tag publicado no se reescribe; para corregir, versión nueva.
 
-Si no: **se quita del shell**.
-
-## Contratos firmados (obligan en Pages)
+## Firmados ya cumplidos (estado actual)
 
 | Evento / contrato | Emisor | Consumidores |
 | --- | --- | --- |
@@ -26,57 +23,66 @@ Si no: **se quita del shell**.
 | `moneda-cambiada@1` | Descubrimiento | Compra, Datos |
 | `presentacion-campus@1` | Shell (impuesto) | Todas las variantes |
 
-`carrito-cambiado@1` estuvo marcado `firmado` en `v0.2.13` por error. Nadie lo implementaba, así que vuelve a **propuesto** y no obliga permanencia.
+Todas las variantes figuran como firmantes (v0.2.15).
 
-## Estado real en Pages (comprobado 09/12, shell `v0.3.16`)
+## Estado actual en Pages (comprobado 09/12, shell `v0.3.16`)
 
-| Variante | Tag en shell | Firmados de su rol en Pages | Pendiente |
-| --- | --- | --- | --- |
-| Identidad A | `0.2.11` | Sí | — |
-| Identidad B | `0.4.0` | Sí | PR de firma campus del equipo |
-| Descubrimiento A | `0.2.21` | Sí | — |
-| Descubrimiento B | `0.1.7` | Sí (campus + moneda desde 09/12 09:51) | PR de firma moneda y campus |
-| Descubrimiento C | `0.3.0` | Sí | PR de firma moneda y campus |
-| Compra A | `0.2.2` | Sí | — |
-| Compra B | `0.3.2` | **No**: no emite `@2` ni escucha moneda | Publicar tag con `@2` + moneda, o fuera |
-| Compra C | `0.4.9` | Sí (emite `@2`) | La `0.4.7` se reescribió tras publicarla y dejó de cargar: no volver a hacerlo |
-| Datos A | `0.3.0` | **No**: no escucha moneda | Publicar tag que escuche moneda, o fuera |
-| Datos B | `0.6.0` | Sí | PR de firma `@2`, moneda y campus · re-probar F-FLU |
-
-Descubrimiento B salió en `v0.3.15` porque se miró `v0.1.5`; su `v0.1.7` ya cumplía y vuelve en `v0.3.16`.
-
-## Aviso (deadline **lunes 14/12 12:00**)
-
-- **Salen** si no publican tag conforme: **Compra B** (`@2` + moneda) y **Datos A** (moneda).
-- **Deben firmar por PR** (el código ya cumple): Identidad B, Descubrimiento B, Descubrimiento C, Datos B, y Compra B si se queda.
-- El profesor **no firma** en nombre de ningún equipo.
-
-## Propuestos (semana que viene)
-
-No obligan permanencia hoy. Mesa 14/12: firmar o aparcar.
-
-| Evento | Emisor | Consumen |
+| Variante | Versión | Firmados de hoy en Pages |
 | --- | --- | --- |
-| [`carrito-cambiado@1`](ucjc-compra-carrito-cambiado@1.md) | Compra | Desc, Datos, Id |
-| [`preferencias-cambiadas@1`](ucjc-identidad-preferencias-cambiadas@1.md) | Identidad | Los otros tres |
-| [`lista-pedidos-cambiada@1`](ucjc-datos-lista-pedidos-cambiada@1.md) | Datos | Los otros tres |
-| [`checkout-iniciado@1`](ucjc-compra-checkout-iniciado@1.md) | Compra | Los otros tres |
-| [`seleccion-cambiada@1`](ucjc-descubrimiento-seleccion-cambiada@1.md) | Descubrimiento | Los otros tres |
+| Identidad A | `0.2.11` | Sí |
+| Identidad B | `0.4.0` | Sí |
+| Descubrimiento A | `0.2.21` | Sí |
+| Descubrimiento B | `0.1.7` | Sí |
+| Descubrimiento C | `0.3.0` | Sí |
+| Compra A | `0.2.2` | Sí |
+| Compra B | `0.3.2` | **No**: no emite `@2` ni escucha moneda |
+| Compra C | `0.4.9` | Sí (la `0.4.7` se reescribió tras publicarla: no repetir) |
+| Datos A | `0.3.0` | **No**: no escucha moneda |
+| Datos B | `0.6.0` | Sí |
 
-## Qué cuenta la semana que viene
+## Nuevos firmados el 09/12 · obligatorios el lunes 14/12 a las 12:00
 
-### Lunes 14/12 · S25 · Usabilidad
+Ninguna variante los implementa hoy. Escuchar significa reaccionar de forma visible, no solo registrar el listener.
 
-- Variantes que **sigan** tras el corte 12:00.
-- 3 tareas cronometradas × 2 variantes.
-- Ideal: observar eco de carrito / checkout / lista de pedidos (firmados + propuestos).
+| Evento | Emisor | Consumidores |
+| --- | --- | --- |
+| [`carrito-cambiado@1`](ucjc-compra-carrito-cambiado@1.md) | Compra | Descubrimiento, Datos, Identidad |
+| [`preferencias-cambiadas@1`](ucjc-identidad-preferencias-cambiadas@1.md) | Identidad | Descubrimiento, Compra, Datos |
+| [`seleccion-cambiada@1`](ucjc-descubrimiento-seleccion-cambiada@1.md) | Descubrimiento | Identidad, Compra, Datos |
+| [`checkout-iniciado@1`](ucjc-compra-checkout-iniciado@1.md) | Compra | Identidad, Descubrimiento, Datos |
+| [`lista-pedidos-cambiada@1`](ucjc-datos-lista-pedidos-cambiada@1.md) | Datos | Identidad, Descubrimiento, Compra |
 
-### Miércoles 16/12 · S26 · Portfolio
+### Entregas nuevas por pieza
 
-Tag + URL + contratos firmados que cumplís + propuestos firmados o aparcados + una deuda honesta.
+| Pieza | Emite | Escucha | Nuevas |
+| --- | --- | --- | --- |
+| Identidad | preferencias | selección, checkout, lista-pedidos, carrito | 5 |
+| Descubrimiento | selección | carrito, preferencias, checkout, lista-pedidos | 5 |
+| Compra | carrito, checkout | preferencias, selección, lista-pedidos | 5 |
+| Datos | lista-pedidos | carrito, preferencias, selección, checkout | 5 |
 
-## Cómo pedir reentrada / firma
+Además, Compra B (`@2` + moneda) y Datos A (moneda) siguen con lo pendiente de hoy.
 
-1. Fork → PR solo con filas de responsables.
-2. Tag Pages con `remote.js` en 200.
-3. El profesor absorbe en `main` (sin coautores de herramientas) y, si procede, sube el shell.
+## Qué tiene que haber en cada repositorio el lunes 14/12 a las 12:00
+
+1. Versión nueva (sube el MINOR) publicada en Pages, con su URL enviada al profesor.
+2. Los cinco contratos nuevos de su pieza, visibles en la interfaz y en consola (`[evento ucjc]`).
+3. Todo lo firmado de hoy y el campus, igual que antes.
+4. Un test por cada evento nuevo.
+5. README con la versión, qué emite y qué escucha, y lo que falta.
+6. Ninguna versión anterior modificada.
+
+## Nota final
+
+**Nota = 10 × (E / n) × Q**
+
+- **n**: entregas que le tocan a la pieza (contratos de hoy + nuevos + campus): Identidad 7, Descubrimiento 9, Compra 11, Datos 11.
+- **E**: cuántas funcionan en la versión publicada el lunes a las 12:00.
+- **Q**: calidad media de las hechas: 1 completa (funciona, se ve y tiene test) · 0,75 funciona sin test · 0,5 funciona con fallos.
+
+Ejemplos: 11/11 con Q 0,8 → 8,0 · 9/11 con Q 0,95 → 7,8 · 6/11 con Q 1 → 5,5.
+
+## Calendario
+
+- **Lunes 14/12, 12:00:** revisión de cada versión publicada. Por la tarde, test de usabilidad (3 tareas × 2 variantes).
+- **Miércoles 16/12:** entrega final (URL de la versión, evidencia por contrato, resultado del test y lo que falta). Lo que no esté ese día no cuenta.

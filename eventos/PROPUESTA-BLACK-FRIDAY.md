@@ -31,3 +31,4 @@ Mesa **14/12**: firmar o aparcar. No obligan permanencia hasta entonces.
 - `2026-11-25` — moneda / `@2` propuestos.
 - `2026-12-09` — Desc B fuera; moneda/`@2`/carrito/campus **firmados**; 4 contratos nuevos `propuesto`.
 - `2026-12-09` — Corrección (`v0.2.15`): carrito vuelve a `propuesto` (nadie lo implementaba); Desc B vuelve (`v0.1.7` cumplía desde 09:51); Compra C `v0.4.9` con `@2`.
+- `2026-12-09` — `v0.2.16`: los cinco contratos nuevos (carrito, preferencias, selección, checkout, lista-pedidos) pasan a **firmado**, obligatorios el lunes 14/12 12:00.

@@ -125,8 +125,8 @@ Carrito vacío (tras vaciar o tras confirmar pedido, si Compra limpia):
 
 ## Estado del contrato
 
-- [x] `propuesto` — firmantes de todos los grupos anotados (2026-12-09); implementar en Pages antes de pasar a firmado
-- [ ] `firmado`
+- [ ] `propuesto`
+- [x] `firmado` — 09/12/2026 · obligatorio en Pages desde el **lunes 14/12 a las 12:00**
 - [ ] `deprecado`
 
 
@@ -136,3 +136,4 @@ Carrito vacío (tras vaciar o tras confirmar pedido, si Compra limpia):
 - `2026-12-09` — Marcado `firmado` por error (v0.2.13) sin ninguna implementación en Pages.
 - `2026-12-09` — **Vuelve a `propuesto`** (v0.2.14): no obliga permanencia. Mesa 14/12: firmar o aparcar con demo en Pages.
 - `2026-12-09` — Todos los grupos como firmantes anotados; contrato sigue propuesto hasta demo en Pages (v0.2.15).
+- `2026-12-09` — **`firmado`** (v0.2.16): obligatorio para todas las variantes en su versión publicada antes del lunes 14/12 12:00. Escuchar = reaccionar de forma visible.

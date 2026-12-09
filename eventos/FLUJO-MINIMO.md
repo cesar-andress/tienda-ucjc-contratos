@@ -31,11 +31,11 @@ Nada más entra en el paquete «flujo mínimo `@1`». El resto de firmados (camp
 
 Además, para entrar en el shell: `remote.js` + `export default` + Pages HTTPS (ver contrato de carga del shell). Eso es **release**, no contrato.
 
-## Estado (09/12/2026) · tag contratos `v0.2.15` · shell `v0.3.16`
+## Estado (09/12/2026) · tag contratos `v0.2.16` · shell `v0.3.16`
 
 1. Los tres ficheros del flujo mínimo siguen **`firmado`**.
 2. También **`firmado`**: `campana-cambiada@1`, `pedido-confirmado@2`, `moneda-cambiada@1`, `presentacion-campus@1`.
-3. En **`propuesto`** (mesa 14/12):  
+3. **`firmado`** el 09/12, obligatorios el lunes 14/12 12:00:  
    `carrito-cambiado@1`, `preferencias-cambiadas@1`, `seleccion-cambiada@1`, `checkout-iniciado@1`, `lista-pedidos-cambiada@1`.
 4. Permanencia y avisos: [`PRACTICA-FINAL.md`](PRACTICA-FINAL.md). Mesa BF: [`PROPUESTA-BLACK-FRIDAY.md`](PROPUESTA-BLACK-FRIDAY.md).
 5. Shell en vivo: tag **`v0.3.16`** (Descubrimiento A/B/C; Compra C `v0.4.9`).  

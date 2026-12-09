@@ -19,7 +19,7 @@ Tag del repo: **`v0.2.15`**. Shell mínimo: **`v0.3.16`**. Todas las variantes f
 
 Presentación (firmada): [`../presentacion/ucjc-presentacion-campus@1.md`](../presentacion/ucjc-presentacion-campus@1.md).
 
-## Propuestos (mesa 14/12)
+## Firmados el 09/12 · obligatorios el lunes 14/12 12:00
 
 | Evento | Emisor | Fichero |
 | --- | --- | --- |
@@ -31,4 +31,4 @@ Presentación (firmada): [`../presentacion/ucjc-presentacion-campus@1.md`](../pr
 
 ## Permanencia
 
-Ver [`PRACTICA-FINAL.md`](PRACTICA-FINAL.md). Los **firmados** obligan en Pages. Los **propuestos** no, hasta mesa 14/12.
+Ver [`PRACTICA-FINAL.md`](PRACTICA-FINAL.md). Todos los contratos de esta carpeta están **firmados** y obligan en Pages; los cinco nuevos, desde el lunes 14/12 a las 12:00.

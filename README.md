@@ -3,13 +3,12 @@
 **Repositorio (público):** https://github.com/cesar-andress/tienda-ucjc-contratos  
 **Shell en vivo:** https://cesar-andress.github.io/tienda-ucjc-shell/
 
-## Situación actual (09/12/2026) · tag `v0.2.15`
+## Situación actual (09/12/2026) · tag `v0.2.16`
 
 | Hecho | Estado |
 | --- | --- |
-| Tag | **`v0.2.15`** — **todos los grupos como firmantes** en las tablas · shell `v0.3.16` |
-| Firmados | Flujo `@1` · campaña · pedido `@2` · moneda · campus |
-| Propuestos | carrito · preferencias · selección · checkout · lista-pedidos (firmantes anotados; falta demo Pages) |
+| Tag | **`v0.2.16`** — los cinco contratos nuevos pasan a **firmado** (obligatorios el lunes 14/12 12:00) · shell `v0.3.16` |
+| Firmados | Flujo `@1` · campaña · pedido `@2` · moneda · campus · **nuevos:** carrito · preferencias · selección · checkout · lista-pedidos |
 | Práctica final | [`eventos/PRACTICA-FINAL.md`](eventos/PRACTICA-FINAL.md) |
 | Shell | **`v0.3.16`** · Desc B `0.1.7` · Compra C `0.4.9` |
 
@@ -25,7 +24,7 @@
 | `moneda-cambiada@1` | [`eventos/ucjc-descubrimiento-moneda-cambiada@1.md`](eventos/ucjc-descubrimiento-moneda-cambiada@1.md) |
 | `presentacion-campus@1` | [`presentacion/ucjc-presentacion-campus@1.md`](presentacion/ucjc-presentacion-campus@1.md) |
 
-### Propuestos (firmantes de todos los grupos; mesa 14/12)
+### Firmados el 09/12 · obligatorios el lunes 14/12 12:00
 
 | Evento | Fichero |
 | --- | --- |
