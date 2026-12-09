@@ -1,7 +1,7 @@
 # Práctica final · cierre Tienda UCJC (14/12–16/12)
 
 Documento del profesor. Shell mínimo de referencia: **`v0.3.15`**.  
-Contratos repo tag: **`v0.2.11`**.
+Contratos repo tag: **`v0.2.12`**.
 
 ## Regla de permanencia en el shell
 
@@ -32,6 +32,7 @@ Descubrimiento B solo vuelve si publica un tag con campus real y el profesor lo 
 - Objeto: la tienda en vivo con las variantes **que sigan** en el shell.
 - 3 tareas cronometradas × 2 variantes (de la misma pieza o defecto vs alternativa).
 - Entregable de aula: hoja de tiempos + 3 hallazgos priorizados (no «me gusta»).
+- **Propuesta nueva** para complejidad de producto: [`carrito-cambiado@1`](ucjc-compra-carrito-cambiado@1.md) (Compra emite estado del carrito; Descubrimiento puede marcar «ya en carrito»). No es obligatorio para permanecer; sí es material de mesa / portfolio.
 
 ### Miércoles 16/12 · S26 · Portfolio (cierre)
 
@@ -46,7 +47,11 @@ Una página por variante que siga enchufada:
 
 ## Eventos aún `propuesto`
 
-`pedido-confirmado@2` y `moneda-cambiada@1` **no** son obligatorios para permanecer, salvo que vuestro papel diga que ya los cumplís: entonces Pages tiene que coincidir.
+| Evento | ¿Obliga a permanecer? |
+| --- | --- |
+| `pedido-confirmado@2` | No (salvo que vuestro papel diga que ya lo cumplís) |
+| `moneda-cambiada@1` | No (igual) |
+| **`carrito-cambiado@1`** (nuevo 09/12) | No — mesa 14/12: firmar o aparcar |
 
 Antes del 16/12: se firman en mesa o se aparcan. Sin medias tintas.
 

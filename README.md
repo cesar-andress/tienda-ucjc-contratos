@@ -5,18 +5,18 @@ Repositorio central de **contratos** de la práctica **Tienda UCJC** (Desarrollo
 **Repositorio (público):** https://github.com/cesar-andress/tienda-ucjc-contratos  
 **Shell en vivo:** https://cesar-andress.github.io/tienda-ucjc-shell/
 
-## Situación actual (09/12/2026) · tag `v0.2.11`
+## Situación actual (09/12/2026) · tag `v0.2.12`
 
 | Hecho | Estado |
 | --- | --- |
-| Tag / release | **`v0.2.11`** — práctica final + retirada Descubrimiento B · shell mínimo `v0.3.15` |
+| Tag / release | **`v0.2.12`** — `carrito-cambiado@1` propuesto + logos `currentColor` · shell mínimo `v0.3.15` |
 | Este repositorio | **Público** (escritura solo el profesor) |
 | Firmados | Flujo mínimo `@1` + [`campana-cambiada@1`](eventos/ucjc-descubrimiento-campana-cambiada@1.md) |
-| Propuestos (eventos) | [`pedido-confirmado@2`](eventos/ucjc-compra-pedido-confirmado@2.md) · [`moneda-cambiada@1`](eventos/ucjc-descubrimiento-moneda-cambiada@1.md) |
+| Propuestos (eventos) | [`pedido-confirmado@2`](eventos/ucjc-compra-pedido-confirmado@2.md) · [`moneda-cambiada@1`](eventos/ucjc-descubrimiento-moneda-cambiada@1.md) · **[`carrito-cambiado@1`](eventos/ucjc-compra-carrito-cambiado@1.md)** (nuevo) |
 | Propuesto (presentación) | [`presentacion-campus@1`](presentacion/ucjc-presentacion-campus@1.md) |
-| **Práctica final** | [`eventos/PRACTICA-FINAL.md`](eventos/PRACTICA-FINAL.md) — permanencia, 14/12 usabilidad, 16/12 portfolio |
+| **Práctica final** | [`eventos/PRACTICA-FINAL.md`](eventos/PRACTICA-FINAL.md) |
 | Shell | Tag **`v0.3.15`** · Descubrimiento B **fuera** |
-| Aviso 14/12 12:00 | Sin PR campus: Identidad B, Descubrimiento C, Datos B → fuera del shell |
+| Aviso 14/12 12:00 | Sin PR campus: Identidad B, Descubrimiento C, Datos B → fuera |
 
 ### Los tres mensajes del flujo mínimo (nombres canónicos)
 
@@ -34,6 +34,7 @@ ucjc:compra:pedido-confirmado@1
 | `campana-cambiada@1` | [`eventos/ucjc-descubrimiento-campana-cambiada@1.md`](eventos/ucjc-descubrimiento-campana-cambiada@1.md) | `firmado` |
 | `pedido-confirmado@2` | [`eventos/ucjc-compra-pedido-confirmado@2.md`](eventos/ucjc-compra-pedido-confirmado@2.md) | `propuesto` |
 | `moneda-cambiada@1` | [`eventos/ucjc-descubrimiento-moneda-cambiada@1.md`](eventos/ucjc-descubrimiento-moneda-cambiada@1.md) | `propuesto` |
+| `carrito-cambiado@1` | [`eventos/ucjc-compra-carrito-cambiado@1.md`](eventos/ucjc-compra-carrito-cambiado@1.md) | `propuesto` (nuevo 09/12) |
 | `presentacion-campus@1` | [`presentacion/ucjc-presentacion-campus@1.md`](presentacion/ucjc-presentacion-campus@1.md) | `propuesto` |
 
 El `@1` / `@2` es la versión del **contrato del evento**. No es lo mismo que el tag de la pieza. La presentación campus no es un evento: es el estilo y el script que impone el shell.

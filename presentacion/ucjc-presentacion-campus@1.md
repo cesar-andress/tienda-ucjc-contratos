@@ -87,13 +87,14 @@ Si falta una variable que necesitáis, se pide por PR a este contrato. No se inv
 2. Color, tipografía, radios y espaciados salen de las variables `--ucjc-*`, siempre con valor de reserva: `var(--ucjc-brand, #0b3d4a)`. Un color escrito a mano solo puede aparecer como valor de reserva.
 3. Tipografía: `--ucjc-font-sans` y `--ucjc-font-display`. Ni `@font-face`, ni `<link>` de fuentes, ni `font-family` propia.
 4. Ningún `!important`.
+5. **Logos de terceros** (Google, Microsoft, etc.): el relleno / trazo usa `currentColor` (o una variable `--ucjc-*`), no hex de la marca ajena pintados a mano. Hallazgo peer-eval 30/11 (F-CSS en Identidad); Identidad A `0.2.11` ya lo corrige.
 
 ### JS
 
-5. Solo se emiten eventos firmados en `eventos/`, con `window.dispatchEvent` o con `ucjcCampus.emitir` (mismo efecto).
-6. Lo que se escucha se deja de escuchar: el listener que se pone en `window` al montar la pieza se quita en `disconnectedCallback`. `ucjcCampus.escuchar` devuelve la función que lo quita.
-7. Al arrancar se comprueba `window.ucjcCampus?.version === '1'`. Si no está (por ejemplo, en la página de demo del repo, fuera de la tienda), la pieza sigue funcionando con los valores de reserva y `window.dispatchEvent`.
-8. Hay al menos un test que comprueba el `detail` de cada evento que la pieza emite.
+6. Solo se emiten eventos firmados en `eventos/`, con `window.dispatchEvent` o con `ucjcCampus.emitir` (mismo efecto).
+7. Lo que se escucha se deja de escuchar: el listener que se pone en `window` al montar la pieza se quita en `disconnectedCallback`. `ucjcCampus.escuchar` devuelve la función que lo quita.
+8. Al arrancar se comprueba `window.ucjcCampus?.version === '1'`. Si no está (por ejemplo, en la página de demo del repo, fuera de la tienda), la pieza sigue funcionando con los valores de reserva y `window.dispatchEvent`.
+9. Hay al menos un test que comprueba el `detail` de cada evento que la pieza emite.
 
 ### Nota técnica sobre las clases
 
@@ -195,3 +196,4 @@ Una fila por variante. La release es el tag que demuestra la conformidad.
 - `2026-11-30` — Firmas parciales de PRs #6/#14/#15 (tags alineados al shell `v0.3.13`). Sigue `propuesto`. Shell mínimo `v0.3.13`.
 - `2026-12-09` — Absorbe PR #16 (Identidad A `v0.2.11`, Compra B `v0.3.2`). Shell mínimo `v0.3.14`. Sigue `propuesto`.
 - `2026-12-09` — Shell `v0.3.15`: retira Descubrimiento B (Pages sin campus). Publica [`PRACTICA-FINAL.md`](../eventos/PRACTICA-FINAL.md).
+- `2026-12-09` — Aclara logos de terceros con `currentColor` (peer-eval 30/11). Contratos `v0.2.12` + propuesta `carrito-cambiado@1`.
