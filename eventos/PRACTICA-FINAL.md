@@ -80,6 +80,22 @@ Escuchar significa reaccionar de forma visible, no solo registrar el listener.
 
 Además (cierre 14/12): Compra B y Datos A publicaron tags que cubren la deuda `@2`/moneda; Datos A aún debe emitir `lista-pedidos-cambiada@1`; Compra C debe escuchar `seleccion-cambiada@1`.
 
+## Mesa 14/12 · carrito + moneda (propuesto, no obliga permanencia)
+
+Ambigüedad observada: al añadir en una moneda, cambiar moneda y volver a añadir, **Compra C** (clave `productoId|moneda|campaña`) muestra líneas mezcladas; Compra A/B tienden a mono-moneda. El contrato firmado no fija la agregación.
+
+**Recomendación del profesor (Opción A + D):** carrito mono-moneda; al `moneda-cambiada@1` se reexpresa todo; mismo SKU → sube `cantidad`. Vehículo: contratos **propuestos**
+
+| Evento | Fichero |
+| --- | --- |
+| Norma + escenario camiseta | [`PROPUESTA-CARRITO-MONEDA.md`](PROPUESTA-CARRITO-MONEDA.md) |
+| `anadir-al-carrito@2` | [`ucjc-descubrimiento-anadir-al-carrito@2.md`](ucjc-descubrimiento-anadir-al-carrito@2.md) |
+| `carrito-cambiado@2` | [`ucjc-compra-carrito-cambiado@2.md`](ucjc-compra-carrito-cambiado@2.md) |
+
+Escenario: camiseta 10€ → 10$ → 10€ ⇒ **1 línea, cantidad 3** (no 2 ni 3 líneas). Pendiente de firma en aula; no sale nadie del shell por esto hoy.
+
+Alberto Celada Ortega (Erasmus): **Ausente** — fuera de equipos Datos y avisos de este bloque.
+
 ## Qué tiene que haber en cada repositorio el lunes 14/12 a las 12:00
 
 1. Versión nueva (sube el MINOR) publicada en Pages, con su URL enviada al profesor.

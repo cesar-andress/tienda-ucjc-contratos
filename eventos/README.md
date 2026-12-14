@@ -1,10 +1,11 @@
 # Carpeta `eventos/`
 
-Tag del repo: **`v0.2.16`**. Shell mínimo: **`v0.3.16`** (pins 09/12; revisión Tags 14/12 en [`PRACTICA-FINAL.md`](PRACTICA-FINAL.md)). Todas las variantes figuran como firmantes.
+Tag del repo: **`v0.2.16`** (firmados). Shell mínimo: **`v0.3.16`** (pins 09/12; revisión Tags 14/12 en [`PRACTICA-FINAL.md`](PRACTICA-FINAL.md)). Todas las variantes figuran como firmantes.
 
 - Práctica final: [`PRACTICA-FINAL.md`](PRACTICA-FINAL.md)
 - Flujo mínimo: [`FLUJO-MINIMO.md`](FLUJO-MINIMO.md)
 - Mesa BF / firmados recientes: [`PROPUESTA-BLACK-FRIDAY.md`](PROPUESTA-BLACK-FRIDAY.md)
+- Mesa 14/12 carrito+moneda: [`PROPUESTA-CARRITO-MONEDA.md`](PROPUESTA-CARRITO-MONEDA.md)
 
 ## Firmados
 
@@ -29,6 +30,14 @@ Presentación (firmada): [`../presentacion/ucjc-presentacion-campus@1.md`](../pr
 | `seleccion-cambiada@1` | Descubrimiento | [`ucjc-descubrimiento-seleccion-cambiada@1.md`](ucjc-descubrimiento-seleccion-cambiada@1.md) |
 | `carrito-cambiado@1` | Compra | [`ucjc-compra-carrito-cambiado@1.md`](ucjc-compra-carrito-cambiado@1.md) |
 
+## Propuestos · mesa 14/12 (no obligan permanencia)
+
+| Evento | Fichero |
+| --- | --- |
+| Norma carrito mono-moneda | [`PROPUESTA-CARRITO-MONEDA.md`](PROPUESTA-CARRITO-MONEDA.md) |
+| `ucjc:descubrimiento:anadir-al-carrito@2` | [`ucjc-descubrimiento-anadir-al-carrito@2.md`](ucjc-descubrimiento-anadir-al-carrito@2.md) |
+| `ucjc:compra:carrito-cambiado@2` | [`ucjc-compra-carrito-cambiado@2.md`](ucjc-compra-carrito-cambiado@2.md) |
+
 ## Permanencia
 
-Ver [`PRACTICA-FINAL.md`](PRACTICA-FINAL.md). Todos los contratos de esta carpeta están **firmados** y obligan en Pages; los cinco nuevos, desde el lunes 14/12 a las 12:00.
+Ver [`PRACTICA-FINAL.md`](PRACTICA-FINAL.md). Los contratos **firmados** de esta carpeta obligan en Pages; los cinco del 09/12, desde el lunes 14/12 a las 12:00. Los `@2` de carrito/añadir de la mesa 14/12 siguen **propuestos**.

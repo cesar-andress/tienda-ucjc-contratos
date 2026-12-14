@@ -3,14 +3,15 @@
 **Repositorio (público):** https://github.com/cesar-andress/tienda-ucjc-contratos  
 **Shell en vivo:** https://cesar-andress.github.io/tienda-ucjc-shell/
 
-## Situación actual (09/12/2026) · tag `v0.2.16`
+## Situación actual (14/12/2026) · tag firmados `v0.2.16`
 
 | Hecho | Estado |
 | --- | --- |
-| Tag | **`v0.2.16`** — los cinco contratos nuevos pasan a **firmado** (obligatorios el lunes 14/12 12:00) · shell `v0.3.16` |
-| Firmados | Flujo `@1` · campaña · pedido `@2` · moneda · campus · **nuevos:** carrito · preferencias · selección · checkout · lista-pedidos |
+| Tag firmados | **`v0.2.16`** — cinco del 09/12 **firmados** (obligatorios desde 14/12 12:00) · shell `v0.3.16` (pins 09/12; sin bump de manifest hoy) |
+| Firmados | Flujo `@1` · campaña · pedido `@2` · moneda · campus · carrito · preferencias · selección · checkout · lista-pedidos |
+| Propuestos mesa 14/12 | [`anadir-al-carrito@2`](eventos/ucjc-descubrimiento-anadir-al-carrito@2.md) · [`carrito-cambiado@2`](eventos/ucjc-compra-carrito-cambiado@2.md) · norma [`PROPUESTA-CARRITO-MONEDA.md`](eventos/PROPUESTA-CARRITO-MONEDA.md) (Opción A mono-moneda) |
 | Práctica final | [`eventos/PRACTICA-FINAL.md`](eventos/PRACTICA-FINAL.md) |
-| Shell | **`v0.3.16`** · Desc B `0.1.7` · Compra C `0.4.9` |
+| Shell | **`v0.3.16`** · tags nuevos de equipos documentados en hub; Compra C mezcla monedas (lectura B) |
 
 ### Firmados
 
