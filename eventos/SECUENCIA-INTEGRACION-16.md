@@ -34,12 +34,11 @@ Preparad una query fija (anotadla) y la consola abierta (`[evento ucjc]`).
 
 No hay segunda práctica larga. Traed:
 
-1. Tag + URL `remote.js`.
+1. Tag + URL `remote.js` con los `@2` nuevos en Pages.
 2. Query usada en la secuencia.
 3. Captura o guion de 8 pasos (consola + pantalla) — **esbozo**, no monólogo.
-4. `@2` de carrito: firmados en Pages **o** aparcados por escrito.
-5. `lista@2`: intentado **o** aparcado; si solo tenéis `@1` de lista, vale si el paso 5–6 se ve.
-6. Una deuda honesta.
+4. Evidencia Opción A (1 línea · qty 3) y de `lista@2` si sois Datos / consumidores.
+5. Una deuda honesta.
 
 ## Quién debe cuidar qué
 

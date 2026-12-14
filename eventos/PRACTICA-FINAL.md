@@ -1,6 +1,6 @@
 # Práctica final · cierre Tienda UCJC (14/12–16/12)
 
-Documento del profesor. Shell de referencia: **`v0.3.17`** · contratos **`v0.2.16`**.
+Documento del profesor. Shell de referencia: **`v0.3.17`** · contratos **`v0.2.17`**.
 
 ## Regla de permanencia en el shell
 
@@ -67,11 +67,11 @@ Escuchar significa reaccionar de forma visible, no solo registrar el listener.
 | Compra | carrito, checkout | preferencias, selección, lista-pedidos | 5 |
 | Datos | lista-pedidos | carrito, preferencias, selección, checkout | 5 |
 
-## Mesa 14/12 · carrito + moneda (propuesto, no obliga permanencia)
+## Mesa 14/12 · carrito + moneda + lista@2 (firmado · deadline 16/12)
 
-Ambigüedad observada: al añadir en una moneda, cambiar moneda y volver a añadir, **Compra C** (clave `productoId|moneda|campaña`) muestra líneas mezcladas; Compra A/B tienden a mono-moneda. El contrato firmado no fija la agregación.
+Ambigüedad observada: al añadir en una moneda, cambiar moneda y volver a añadir, **Compra C** (clave `productoId|moneda|campaña`) muestra líneas mezcladas; Compra A/B tienden a mono-moneda. El contrato `@1` no fijaba la agregación.
 
-**Recomendación del profesor (Opción A + D):** carrito mono-moneda; al `moneda-cambiada@1` se reexpresa todo; mismo SKU → sube `cantidad`. Vehículo: contratos **propuestos**
+**Decisión (Opción A):** carrito mono-moneda; al `moneda-cambiada@1` se reexpresa todo; mismo SKU → sube `cantidad`. Contratos **firmados** (impuestos):
 
 | Evento / doc | Fichero |
 | --- | --- |
@@ -81,7 +81,9 @@ Ambigüedad observada: al añadir en una moneda, cambiar moneda y volver a añad
 | `lista-pedidos-cambiada@2` | [`ucjc-datos-lista-pedidos-cambiada@2.md`](ucjc-datos-lista-pedidos-cambiada@2.md) (`causa` + `revision`) |
 | Secuencia cruzada (hasta 16/12) | [`SECUENCIA-INTEGRACION-16.md`](SECUENCIA-INTEGRACION-16.md) |
 
-Escenario camiseta: 10€ → 10$ → 10€ ⇒ **1 línea, cantidad 3**. Los `@2` siguen **propuestos** (firmar o aparcar en aula). El miércoles es **esbozo** de la secuencia, no otra práctica larga.
+Escenario camiseta: 10€ → 10$ → 10€ ⇒ **1 línea, cantidad 3**.  
+Los `@2` de carrito / añadir / lista están **firmados** (impuestos 14/12). **Deadline Pages: miércoles 16/12.**  
+El miércoles es **esbozo** de la secuencia, no otra práctica larga.
 
 Alberto Celada Ortega (Erasmus): **Ausente** — fuera de equipos Datos y avisos de este bloque.
 

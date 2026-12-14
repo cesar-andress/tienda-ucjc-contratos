@@ -1,6 +1,6 @@
 # Carpeta `eventos/`
 
-Tag del repo: **`v0.2.16`** (firmados). Shell mínimo: **`v0.3.17`** (corte 14/12: fuera Compra C y Datos A; ver [`PRACTICA-FINAL.md`](PRACTICA-FINAL.md)). Todas las variantes figuran como firmantes (firmas impostas por el profesor 14/12 donde faltaba PR).
+Tag del repo: **`v0.2.17`**. Shell vivo: **`v0.3.17`**. Todas las variantes firmantes (impuestas 14/12). Ver [`PRACTICA-FINAL.md`](PRACTICA-FINAL.md).
 
 - Práctica final: [`PRACTICA-FINAL.md`](PRACTICA-FINAL.md)
 - Flujo mínimo: [`FLUJO-MINIMO.md`](FLUJO-MINIMO.md)
@@ -30,7 +30,9 @@ Presentación (firmada): [`../presentacion/ucjc-presentacion-campus@1.md`](../pr
 | `seleccion-cambiada@1` | Descubrimiento | [`ucjc-descubrimiento-seleccion-cambiada@1.md`](ucjc-descubrimiento-seleccion-cambiada@1.md) |
 | `carrito-cambiado@1` | Compra | [`ucjc-compra-carrito-cambiado@1.md`](ucjc-compra-carrito-cambiado@1.md) |
 
-## Propuestos · mesa 14/12 (no obligan permanencia)
+## Firmados · mesa 14/12 · deadline Pages **miércoles 16/12**
+
+Firmas **impuestas** por el profesor (todas las variantes). Tag repo: **`v0.2.17`**.
 
 | Evento / doc | Fichero |
 | --- | --- |
@@ -38,8 +40,8 @@ Presentación (firmada): [`../presentacion/ucjc-presentacion-campus@1.md`](../pr
 | `ucjc:descubrimiento:anadir-al-carrito@2` | [`ucjc-descubrimiento-anadir-al-carrito@2.md`](ucjc-descubrimiento-anadir-al-carrito@2.md) |
 | `ucjc:compra:carrito-cambiado@2` | [`ucjc-compra-carrito-cambiado@2.md`](ucjc-compra-carrito-cambiado@2.md) |
 | `ucjc:datos:lista-pedidos-cambiada@2` | [`ucjc-datos-lista-pedidos-cambiada@2.md`](ucjc-datos-lista-pedidos-cambiada@2.md) (`causa` + `revision`) |
-| Secuencia cruzada hasta el 16/12 | [`SECUENCIA-INTEGRACION-16.md`](SECUENCIA-INTEGRACION-16.md) |
+| Secuencia cruzada (esbozo 16/12) | [`SECUENCIA-INTEGRACION-16.md`](SECUENCIA-INTEGRACION-16.md) |
 
 ## Permanencia
 
-Ver [`PRACTICA-FINAL.md`](PRACTICA-FINAL.md). Los contratos **firmados** de esta carpeta obligan en Pages; los cinco del 09/12, desde el lunes 14/12 a las 12:00. Los `@2` de carrito/añadir de la mesa 14/12 siguen **propuestos**.
+Ver [`PRACTICA-FINAL.md`](PRACTICA-FINAL.md). Los firmados de `v0.2.16` obligaban el 14/12 12:00. Los tres `@2` de arriba obligan en Pages el **16/12** (esbozo / portfolio).

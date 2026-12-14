@@ -114,23 +114,24 @@ Carrito vacío:
 
 | Equipo | Rol | Nombre del responsable | Fecha | Firma / visto bueno |
 | --- | --- | --- | --- | --- |
-| Compra A | Emisor | — | — | Pendiente mesa |
-| Compra B | Emisor | — | — | Pendiente mesa |
-| Compra C | Emisor | — | — | Pendiente mesa |
-| Descubrimiento A | Consumidor | — | — | Pendiente mesa |
-| Descubrimiento B | Consumidor | — | — | Pendiente mesa |
-| Descubrimiento C | Consumidor | — | — | Pendiente mesa |
-| Datos A | Consumidor | — | — | Pendiente mesa |
-| Datos B | Consumidor | — | — | Pendiente mesa |
-| Identidad A | Consumidor | — | — | Pendiente mesa |
-| Identidad B | Consumidor | — | — | Pendiente mesa |
+| Compra A | Emisor | Adrián Pingarrón | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Compra B | Emisor | Sebastián Blanco | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Compra C | Emisor | Daniel Molina Viton | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Descubrimiento A | Consumidor | Daniel Molina Viton | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Descubrimiento B | Consumidor | Adrián Pingarrón | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Descubrimiento C | Consumidor | Juan Pedro Faba Prados | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Datos A | Consumidor | Hans Jefferson Arauco Sanchez | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Datos B | Consumidor | Juan Pedro Faba Prados | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Identidad A | Consumidor | Sebastián Blanco | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Identidad B | Consumidor | Juan Pedro Faba Prados | 2026-12-14 | Firmado (impuesto por el profesor) |
 
 ## Estado del contrato
 
-- [x] `propuesto` — mesa 14/12/2026
-- [ ] `firmado`
+- [ ] `propuesto`
+- [x] `firmado` — 14/12/2026 · **obligatorio en Pages el miércoles 16/12** (Opción A: 1 línea · qty 3)
 - [ ] `deprecado`
 
 ## Historial
 
 - `2026-12-14` — Propuesta del profesor (Opción A mono-moneda + campo `moneda`).
+- `2026-12-14` — **Firmado** (impuesto): deadline Pages **16/12**.

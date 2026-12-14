@@ -94,17 +94,24 @@ Tras logout:
 
 | Equipo | Rol | Nombre | Fecha | Firma |
 | --- | --- | --- | --- | --- |
-| Datos A/B | Emisor | — | — | Pendiente mesa 14/12 |
-| Identidad A/B | Consumidor | — | — | Pendiente |
-| Descubrimiento A/B/C | Consumidor | — | — | Pendiente |
-| Compra A/B/C | Consumidor | — | — | Pendiente |
+| Datos A | Emisor | Hans Jefferson Arauco Sanchez | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Datos B | Emisor | Juan Pedro Faba Prados | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Identidad A | Consumidor | Sebastián Blanco | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Identidad B | Consumidor | Juan Pedro Faba Prados | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Descubrimiento A | Consumidor | Daniel Molina Viton | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Descubrimiento B | Consumidor | Adrián Pingarrón | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Descubrimiento C | Consumidor | Juan Pedro Faba Prados | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Compra A | Consumidor | Adrián Pingarrón | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Compra B | Consumidor | Sebastián Blanco | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Compra C | Consumidor | Daniel Molina Viton | 2026-12-14 | Firmado (impuesto por el profesor) |
 
 ## Estado del contrato
 
-- [x] `propuesto` — 14/12/2026
-- [ ] `firmado`
+- [ ] `propuesto`
+- [x] `firmado` — 14/12/2026 · **obligatorio en Pages el miércoles 16/12**
 - [ ] `deprecado`
 
 ## Historial
 
 - `2026-12-14` — Propuesta del profesor (hueco Datos A + F-FLU medible con `causa`/`revision`).
+- `2026-12-14` — **Firmado** (impuesto): deadline Pages **16/12**.

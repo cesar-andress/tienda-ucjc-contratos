@@ -1,7 +1,7 @@
 # Mesa 14/12 — carrito y moneda (ambigüedad)
 
-Shell vivo: **`v0.3.16`**. Contratos firmados: **`v0.2.16`**.  
-Este documento es **propuesta de aula** (no obliga permanencia hasta firmar).
+Shell vivo: **`v0.3.17`**. Contratos: **`v0.2.17`**.  
+Norma **firmada** (impuesta 14/12). Deadline Pages: **miércoles 16/12**.
 
 ## Escenario de mesa (camiseta)
 
@@ -37,7 +37,7 @@ Datos A/B: si reciben varios `@2` (Compra C parte por moneda) o totales sin mone
 **Opción A + vehículo D**
 
 - **A (norma de producto):** carrito **mono-moneda**. Al `moneda-cambiada@1`, Compra **reexpresa** todas las líneas a la moneda del catálogo. Mismo SKU → **incrementa `cantidad`**.
-- **D (contrato):** no romper `@1` firmados; publicar versiones **`@2` propuestas**:
+- **D (contrato):** no romper `@1` firmados; publicar **`@2` firmados** (impuestos):
   - [`ucjc-descubrimiento-anadir-al-carrito@2.md`](ucjc-descubrimiento-anadir-al-carrito@2.md)
   - [`ucjc-compra-carrito-cambiado@2.md`](ucjc-compra-carrito-cambiado@2.md)
 
@@ -61,9 +61,10 @@ Encaja con micro-frontends UCJC: el catálogo manda la moneda (`moneda-cambiada@
 ## Estado
 
 - [x] Propuesto en mesa **14/12/2026**
-- [ ] Firmado (pendiente de aula)
+- [x] Firmado (impuesto) **14/12/2026** · deadline Pages **16/12**
 - [ ] Deprecado
 
 ## Historial
 
 - `2026-12-14` — Escenario camiseta en aula; recomendación Opción A + contratos `@2` propuestos.
+- `2026-12-14` — Norma + `anadir@2` / `carrito@2` **firmados** (impuestos); deadline **16/12**.

@@ -75,19 +75,20 @@ Quien aún emita solo `@1` debe seguir mandando `precio` en **euros** (texto del
 
 | Equipo | Rol | Nombre del responsable | Fecha | Firma / visto bueno |
 | --- | --- | --- | --- | --- |
-| Descubrimiento A | Emisor | — | — | Pendiente mesa |
-| Descubrimiento B | Emisor | — | — | Pendiente mesa |
-| Descubrimiento C | Emisor | — | — | Pendiente mesa |
-| Compra A | Consumidor | — | — | Pendiente mesa |
-| Compra B | Consumidor | — | — | Pendiente mesa |
-| Compra C | Consumidor | — | — | Pendiente mesa |
+| Descubrimiento A | Emisor | Daniel Molina Viton | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Descubrimiento B | Emisor | Adrián Pingarrón | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Descubrimiento C | Emisor | Juan Pedro Faba Prados | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Compra A | Consumidor | Adrián Pingarrón | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Compra B | Consumidor | Sebastián Blanco | 2026-12-14 | Firmado (impuesto por el profesor) |
+| Compra C | Consumidor | Daniel Molina Viton | 2026-12-14 | Firmado (impuesto por el profesor) |
 
 ## Estado del contrato
 
-- [x] `propuesto` — mesa 14/12/2026
-- [ ] `firmado`
+- [ ] `propuesto`
+- [x] `firmado` — 14/12/2026 · **obligatorio en Pages el miércoles 16/12** (esbozo / portfolio)
 - [ ] `deprecado`
 
 ## Historial
 
 - `2026-12-14` — Propuesta del profesor (ambigüedad carrito + moneda; escenario camiseta).
+- `2026-12-14` — **Firmado** (impuesto): deadline Pages **16/12**.
