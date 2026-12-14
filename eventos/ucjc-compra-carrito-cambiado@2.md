@@ -29,7 +29,7 @@ Nombre de fichero: `ucjc-compra-carrito-cambiado@2.md`
 
 Como el `@1`, con **`moneda`** en el payload y **reglas de agregación** obligatorias (mesa 14/12).
 
-Norma Opción A (canónica propuesta):
+Norma Opción A (canónica · firmada):
 
 1. El carrito es **mono-moneda**: todos los `precio` de `lineas[]` están en `moneda`.
 2. Agregación: **una línea por `productoId`**. Mismo SKU → se suma `cantidad` (no una fila por cada apply).
