@@ -25,9 +25,9 @@ Una variante **solo** sigue en el `manifest.json` si cumple **todo** esto en la 
 
 Todas las variantes figuran como firmantes (v0.2.15).
 
-## Estado actual en Pages (comprobado 09/12, shell `v0.3.16`)
+## Estado en Pages · pins del shell `v0.3.16` (09/12)
 
-| Variante | Versión | Firmados de hoy en Pages |
+| Variante | Versión en shell | Firmados «de hoy» (09/12) en ese tag |
 | --- | --- | --- |
 | Identidad A | `0.2.11` | Sí |
 | Identidad B | `0.4.0` | Sí |
@@ -35,14 +35,31 @@ Todas las variantes figuran como firmantes (v0.2.15).
 | Descubrimiento B | `0.1.7` | Sí |
 | Descubrimiento C | `0.3.0` | Sí |
 | Compra A | `0.2.2` | Sí |
-| Compra B | `0.3.2` | **No**: no emite `@2` ni escucha moneda |
-| Compra C | `0.4.9` | Sí (la `0.4.7` se reescribió tras publicarla: no repetir) |
-| Datos A | `0.3.0` | **No**: no escucha moneda |
+| Compra B | `0.3.2` | **No** en el pin del shell (`@2` + moneda) |
+| Compra C | `0.4.9` | Sí (la `0.4.7` se reescribió: no repetir) |
+| Datos A | `0.3.0` | **No** en el pin del shell (moneda) |
 | Datos B | `0.6.0` | Sí |
+
+## Revisión 14/12 12:00 · tags nuevos en Pages (shell aún no los carga)
+
+Escuchar «visible» = criterio de nota; la tabla es evidencia estática del `remote.js`.
+
+| Variante | Tag publicado | Deuda 09/12 | Cinco firmados (estático) |
+| --- | --- | --- | --- |
+| Identidad A | `0.3.1` | — | OK |
+| Identidad B | `0.5.0` | — | OK |
+| Descubrimiento A | `0.2.31` | — | OK |
+| Descubrimiento B | `0.2.1` | — | OK |
+| Descubrimiento C | `0.4.0` | — | OK |
+| Compra A | `0.3.1` | — | OK |
+| Compra B | `0.4.1` (11/12) | **PASS** `@2` + moneda | OK |
+| Compra C | `0.4.15` | — | **Hueco**: no escucha `seleccion-cambiada@1` |
+| Datos A | `0.4.0` (14/12 11:27) | **PASS** moneda | **FAIL** no emite `lista-pedidos-cambiada@1` |
+| Datos B | `0.7.0` | — | OK |
 
 ## Nuevos firmados el 09/12 · obligatorios el lunes 14/12 a las 12:00
 
-Ninguna variante los implementa hoy. Escuchar significa reaccionar de forma visible, no solo registrar el listener.
+Escuchar significa reaccionar de forma visible, no solo registrar el listener.
 
 | Evento | Emisor | Consumidores |
 | --- | --- | --- |
@@ -61,7 +78,7 @@ Ninguna variante los implementa hoy. Escuchar significa reaccionar de forma visi
 | Compra | carrito, checkout | preferencias, selección, lista-pedidos | 5 |
 | Datos | lista-pedidos | carrito, preferencias, selección, checkout | 5 |
 
-Además, Compra B (`@2` + moneda) y Datos A (moneda) siguen con lo pendiente de hoy.
+Además (cierre 14/12): Compra B y Datos A publicaron tags que cubren la deuda `@2`/moneda; Datos A aún debe emitir `lista-pedidos-cambiada@1`; Compra C debe escuchar `seleccion-cambiada@1`.
 
 ## Qué tiene que haber en cada repositorio el lunes 14/12 a las 12:00
 
