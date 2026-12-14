@@ -137,3 +137,4 @@ Carrito vacío (tras vaciar o tras confirmar pedido, si Compra limpia):
 - `2026-12-09` — **Vuelve a `propuesto`** (v0.2.14): no obliga permanencia. Mesa 14/12: firmar o aparcar con demo en Pages.
 - `2026-12-09` — Todos los grupos como firmantes anotados; contrato sigue propuesto hasta demo en Pages (v0.2.15).
 - `2026-12-09` — **`firmado`** (v0.2.16): obligatorio para todas las variantes en su versión publicada antes del lunes 14/12 12:00. Escuchar = reaccionar de forma visible.
+- `2026-12-14` — Firmas impostas por el profesor donde faltaba PR de mesa; todas las variantes firmantes por defecto. Shell corte `v0.3.17`.

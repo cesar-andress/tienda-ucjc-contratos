@@ -200,3 +200,4 @@ Una fila por variante. La release es el tag que demuestra la conformidad.
 - `2026-12-09` — Contrato **`firmado`** en mesa del profesor (cierre del bloque; contratos `v0.2.13`).
 - `2026-12-09` — Shell `v0.3.16`: Descubrimiento B vuelve (`v0.1.7` con campus). Las filas sin responsable no las firma el profesor (contratos `v0.2.14`).
 - `2026-12-09` — Todas las variantes firmantes (contratos `v0.2.15`).
+- `2026-12-14` — Firmas impostas por el profesor donde faltaba PR de mesa; todas las variantes firmantes por defecto. Shell corte `v0.3.17`.

@@ -1,15 +1,17 @@
 # Práctica final · cierre Tienda UCJC (14/12–16/12)
 
-Documento del profesor. Shell de referencia: **`v0.3.16`** · contratos **`v0.2.16`**.
+Documento del profesor. Shell de referencia: **`v0.3.17`** · contratos **`v0.2.16`**.
 
 ## Regla de permanencia en el shell
 
 Una variante **solo** sigue en el `manifest.json` si cumple **todo** esto en la versión publicada que carga el shell (no en `main`):
 
-1. **Contratos firmados** de su rol: los de hoy y los cinco nuevos (tablas abajo).
+1. **Contratos firmados** de su rol: los de base y los cinco nuevos (tablas abajo).
 2. **`presentacion-campus@1`** en código (`--ucjc-*` + `ucjcCampus` + logos `currentColor`).
 3. **Papel = Pages**: lo firmado lo hace el `remote.js` de esa versión.
 4. **Release inmutable**: un tag publicado no se reescribe; para corregir, versión nueva.
+
+**Firmas (14/12):** todas las variantes están **firmadas por defecto**. Si faltaba PR de mesa, el profesor **impuso** la firma. No es bloqueante «falta PR de firma» ni «pendiente mesa de firma de equipo».
 
 ## Firmados ya cumplidos (estado actual)
 
@@ -23,39 +25,26 @@ Una variante **solo** sigue en el `manifest.json` si cumple **todo** esto en la 
 | `moneda-cambiada@1` | Descubrimiento | Compra, Datos |
 | `presentacion-campus@1` | Shell (impuesto) | Todas las variantes |
 
-Todas las variantes figuran como firmantes (v0.2.15).
+Todas las variantes figuran como firmantes (v0.2.15+; firmas impostas 14/12 donde faltaba PR).
 
-## Estado en Pages · pins del shell `v0.3.16` (09/12)
+## Corte shell `v0.3.17` (14/12) · evidencia estática Pages
 
-| Variante | Versión en shell | Firmados «de hoy» (09/12) en ese tag |
-| --- | --- | --- |
-| Identidad A | `0.2.11` | Sí |
-| Identidad B | `0.4.0` | Sí |
-| Descubrimiento A | `0.2.21` | Sí |
-| Descubrimiento B | `0.1.7` | Sí |
-| Descubrimiento C | `0.3.0` | Sí |
-| Compra A | `0.2.2` | Sí |
-| Compra B | `0.3.2` | **No** en el pin del shell (`@2` + moneda) |
-| Compra C | `0.4.9` | Sí (la `0.4.7` se reescribió: no repetir) |
-| Datos A | `0.3.0` | **No** en el pin del shell (moneda) |
-| Datos B | `0.6.0` | Sí |
+Revisión `remote.js` HTTPS del **latest** de cada variante. Escuchar «visible» = criterio de nota en aula; la tabla es evidencia estática.
 
-## Revisión 14/12 12:00 · tags nuevos en Pages (shell aún no los carga)
+| Variante | Tag en shell `v0.3.17` | Permanencia base | Cinco nuevos | Decisión |
+| --- | --- | --- | --- | --- |
+| Identidad A | `0.3.1` | OK | OK | **Permanece** (pin latest) |
+| Identidad B | `0.5.0` | OK | OK | **Permanece** |
+| Descubrimiento A | `0.2.31` | OK | OK | **Permanece** |
+| Descubrimiento B | `0.2.1` | OK | OK | **Permanece** |
+| Descubrimiento C | `0.4.0` | OK | OK | **Permanece** |
+| Compra A | `0.3.1` | OK | OK | **Permanece** |
+| Compra B | `0.4.1` | OK (`@2`+moneda) | OK | **Permanece** (antes pin `0.3.2` roto) |
+| Compra C | — | OK en `0.4.15` | **FAIL** sin `seleccion-cambiada@1` | **Fuera** del manifest |
+| Datos A | — | OK moneda en `0.4.0` | **FAIL** no emite `lista-pedidos-cambiada@1` | **Fuera** del manifest |
+| Datos B | `0.7.0` | OK | OK | **Permanece** |
 
-Escuchar «visible» = criterio de nota; la tabla es evidencia estática del `remote.js`.
-
-| Variante | Tag publicado | Deuda 09/12 | Cinco firmados (estático) |
-| --- | --- | --- | --- |
-| Identidad A | `0.3.1` | — | OK |
-| Identidad B | `0.5.0` | — | OK |
-| Descubrimiento A | `0.2.31` | — | OK |
-| Descubrimiento B | `0.2.1` | — | OK |
-| Descubrimiento C | `0.4.0` | — | OK |
-| Compra A | `0.3.1` | — | OK |
-| Compra B | `0.4.1` (11/12) | **PASS** `@2` + moneda | OK |
-| Compra C | `0.4.15` | — | **Hueco**: no escucha `seleccion-cambiada@1` |
-| Datos A | `0.4.0` (14/12 11:27) | **PASS** moneda | **FAIL** no emite `lista-pedidos-cambiada@1` |
-| Datos B | `0.7.0` | — | OK |
+Defecto: Id A / Desc A / Compra A / Datos B. Query: `?identidad=a|b&descubrimiento=a|b|c&compra=a|b` (sin `compra=c` ni `datos=a`).
 
 ## Nuevos firmados el 09/12 · obligatorios el lunes 14/12 a las 12:00
 
@@ -78,8 +67,6 @@ Escuchar significa reaccionar de forma visible, no solo registrar el listener.
 | Compra | carrito, checkout | preferencias, selección, lista-pedidos | 5 |
 | Datos | lista-pedidos | carrito, preferencias, selección, checkout | 5 |
 
-Además (cierre 14/12): Compra B y Datos A publicaron tags que cubren la deuda `@2`/moneda; Datos A aún debe emitir `lista-pedidos-cambiada@1`; Compra C debe escuchar `seleccion-cambiada@1`.
-
 ## Mesa 14/12 · carrito + moneda (propuesto, no obliga permanencia)
 
 Ambigüedad observada: al añadir en una moneda, cambiar moneda y volver a añadir, **Compra C** (clave `productoId|moneda|campaña`) muestra líneas mezcladas; Compra A/B tienden a mono-moneda. El contrato firmado no fija la agregación.
@@ -92,30 +79,47 @@ Ambigüedad observada: al añadir en una moneda, cambiar moneda y volver a añad
 | `anadir-al-carrito@2` | [`ucjc-descubrimiento-anadir-al-carrito@2.md`](ucjc-descubrimiento-anadir-al-carrito@2.md) |
 | `carrito-cambiado@2` | [`ucjc-compra-carrito-cambiado@2.md`](ucjc-compra-carrito-cambiado@2.md) |
 
-Escenario: camiseta 10€ → 10$ → 10€ ⇒ **1 línea, cantidad 3** (no 2 ni 3 líneas). Pendiente de firma en aula; no sale nadie del shell por esto hoy.
+Escenario: camiseta 10€ → 10$ → 10€ ⇒ **1 línea, cantidad 3**. Pendiente de firma en aula; **no** se firman `@2` solo por este corte (siguen propuestos).
 
 Alberto Celada Ortega (Erasmus): **Ausente** — fuera de equipos Datos y avisos de este bloque.
-
-## Qué tiene que haber en cada repositorio el lunes 14/12 a las 12:00
-
-1. Versión nueva (sube el MINOR) publicada en Pages, con su URL enviada al profesor.
-2. Los cinco contratos nuevos de su pieza, visibles en la interfaz y en consola (`[evento ucjc]`).
-3. Todo lo firmado de hoy y el campus, igual que antes.
-4. Un test por cada evento nuevo.
-5. README con la versión, qué emite y qué escucha, y lo que falta.
-6. Ninguna versión anterior modificada.
 
 ## Nota final
 
 **Nota = 10 × (E / n) × Q**
 
-- **n**: entregas que le tocan a la pieza (contratos de hoy + nuevos + campus): Identidad 7, Descubrimiento 9, Compra 11, Datos 11.
-- **E**: cuántas funcionan en la versión publicada el lunes a las 12:00.
-- **Q**: calidad media de las hechas: 1 completa (funciona, se ve y tiene test) · 0,75 funciona sin test · 0,5 funciona con fallos.
+- **n**: entregas que le tocan a la pieza (contratos de base + nuevos + campus según rol): Identidad **7**, Descubrimiento **9**, Compra **11**, Datos **11**.
+- **E**: cuántas funcionan en la versión publicada el lunes a las 12:00 (evidencia estática Pages + demo en aula cuando haya).
+- **Q**: calidad media de las hechas: 1 completa (funciona, se ve y tiene test) · 0,75 funciona sin test / con fallos menores · 0,5 funciona con fallos graves.
 
-Ejemplos: 11/11 con Q 0,8 → 8,0 · 9/11 con Q 0,95 → 7,8 · 6/11 con Q 1 → 5,5.
+### Notas orientativas por variante (14/12 · evidencia estática; Q estimada)
+
+| Variante | Tag evaluado | n | E | Hueco | Q est. | Nota | En shell |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Identidad A | `0.3.1` | 7 | 7 | — | 0,90 | **9,0** | Sí |
+| Identidad B | `0.5.0` | 7 | 7 | — | 0,90 | **9,0** | Sí |
+| Descubrimiento A | `0.2.31` | 9 | 9 | — | 0,90 | **9,0** | Sí |
+| Descubrimiento B | `0.2.1` | 9 | 9 | — | 0,90 | **9,0** | Sí |
+| Descubrimiento C | `0.4.0` | 9 | 9 | — | 0,90 | **9,0** | Sí |
+| Compra A | `0.3.1` | 11 | 11 | — | 0,90 | **9,0** | Sí |
+| Compra B | `0.4.1` | 11 | 11 | — | 0,90 | **9,0** | Sí |
+| Compra C | `0.4.15` | 11 | 10 | sin `seleccion-cambiada@1` | 0,75 | **6,8** | **No** |
+| Datos A | `0.4.0` | 11 | 10 | no emite `lista-pedidos-cambiada@1` | 0,75 | **6,8** | **No** |
+| Datos B | `0.7.0` | 11 | 11 | — | 0,90 | **9,0** | Sí |
+
+Q=0,90 = presencia estática completa en `remote.js` (reacción visible / batería de tests no re-auditada en este corte).  
+Q=0,75 = falta un firmado obligatorio de los cinco → sale del shell.
+
+### Medias por grupo (PDF USB 09/12)
+
+| Grupo | Variantes | Notas | Media |
+| --- | --- | --- | --- |
+| G1 `ucjc-ecommerce-identidad` | Identidad A, Compra B | 9,0 · 9,0 | **9,0** |
+| G2 `dani84mol` | Descubrimiento A, Compra C | 9,0 · 6,8 | **7,9** |
+| G3 `tienda-ucjc-compra` | Compra A, Descubrimiento B | 9,0 · 9,0 | **9,0** |
+| G4 `HansJeffAS` | Datos A | 6,8 | **6,8** |
+| G5 `Juampee` | Identidad B, Descubrimiento C, Datos B | 9,0 · 9,0 · 9,0 | **9,0** |
 
 ## Calendario
 
-- **Lunes 14/12, 12:00:** revisión de cada versión publicada. Por la tarde, test de usabilidad (3 tareas × 2 variantes).
+- **Lunes 14/12, 12:00:** revisión de cada versión publicada · corte shell `v0.3.17`. Por la tarde, test de usabilidad (3 tareas × variantes enchufadas).
 - **Miércoles 16/12:** entrega final (URL de la versión, evidencia por contrato, resultado del test y lo que falta). Lo que no esté ese día no cuenta.

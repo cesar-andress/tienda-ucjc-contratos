@@ -1,6 +1,6 @@
 # Carpeta `eventos/`
 
-Tag del repo: **`v0.2.16`** (firmados). Shell mínimo: **`v0.3.16`** (pins 09/12; revisión Tags 14/12 en [`PRACTICA-FINAL.md`](PRACTICA-FINAL.md)). Todas las variantes figuran como firmantes.
+Tag del repo: **`v0.2.16`** (firmados). Shell mínimo: **`v0.3.17`** (corte 14/12: fuera Compra C y Datos A; ver [`PRACTICA-FINAL.md`](PRACTICA-FINAL.md)). Todas las variantes figuran como firmantes (firmas impostas por el profesor 14/12 donde faltaba PR).
 
 - Práctica final: [`PRACTICA-FINAL.md`](PRACTICA-FINAL.md)
 - Flujo mínimo: [`FLUJO-MINIMO.md`](FLUJO-MINIMO.md)
