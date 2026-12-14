@@ -32,11 +32,13 @@ Presentación (firmada): [`../presentacion/ucjc-presentacion-campus@1.md`](../pr
 
 ## Propuestos · mesa 14/12 (no obligan permanencia)
 
-| Evento | Fichero |
+| Evento / doc | Fichero |
 | --- | --- |
 | Norma carrito mono-moneda | [`PROPUESTA-CARRITO-MONEDA.md`](PROPUESTA-CARRITO-MONEDA.md) |
 | `ucjc:descubrimiento:anadir-al-carrito@2` | [`ucjc-descubrimiento-anadir-al-carrito@2.md`](ucjc-descubrimiento-anadir-al-carrito@2.md) |
 | `ucjc:compra:carrito-cambiado@2` | [`ucjc-compra-carrito-cambiado@2.md`](ucjc-compra-carrito-cambiado@2.md) |
+| `ucjc:datos:lista-pedidos-cambiada@2` | [`ucjc-datos-lista-pedidos-cambiada@2.md`](ucjc-datos-lista-pedidos-cambiada@2.md) (`causa` + `revision`) |
+| Secuencia cruzada hasta el 16/12 | [`SECUENCIA-INTEGRACION-16.md`](SECUENCIA-INTEGRACION-16.md) |
 
 ## Permanencia
 
