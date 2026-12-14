@@ -73,13 +73,15 @@ Ambigüedad observada: al añadir en una moneda, cambiar moneda y volver a añad
 
 **Recomendación del profesor (Opción A + D):** carrito mono-moneda; al `moneda-cambiada@1` se reexpresa todo; mismo SKU → sube `cantidad`. Vehículo: contratos **propuestos**
 
-| Evento | Fichero |
+| Evento / doc | Fichero |
 | --- | --- |
 | Norma + escenario camiseta | [`PROPUESTA-CARRITO-MONEDA.md`](PROPUESTA-CARRITO-MONEDA.md) |
 | `anadir-al-carrito@2` | [`ucjc-descubrimiento-anadir-al-carrito@2.md`](ucjc-descubrimiento-anadir-al-carrito@2.md) |
 | `carrito-cambiado@2` | [`ucjc-compra-carrito-cambiado@2.md`](ucjc-compra-carrito-cambiado@2.md) |
+| `lista-pedidos-cambiada@2` | [`ucjc-datos-lista-pedidos-cambiada@2.md`](ucjc-datos-lista-pedidos-cambiada@2.md) (`causa` + `revision`) |
+| Secuencia cruzada (hasta 16/12) | [`SECUENCIA-INTEGRACION-16.md`](SECUENCIA-INTEGRACION-16.md) |
 
-Escenario: camiseta 10€ → 10$ → 10€ ⇒ **1 línea, cantidad 3**. Pendiente de firma en aula; **no** se firman `@2` solo por este corte (siguen propuestos).
+Escenario camiseta: 10€ → 10$ → 10€ ⇒ **1 línea, cantidad 3**. Los `@2` siguen **propuestos** (firmar o aparcar en aula). El miércoles es **esbozo** de la secuencia, no otra práctica larga.
 
 Alberto Celada Ortega (Erasmus): **Ausente** — fuera de equipos Datos y avisos de este bloque.
 
@@ -122,4 +124,4 @@ Q=0,75 = falta un firmado obligatorio de los cinco → sale del shell.
 ## Calendario
 
 - **Lunes 14/12, 12:00:** revisión de cada versión publicada · corte shell `v0.3.17`. Por la tarde, test de usabilidad (3 tareas × variantes enchufadas).
-- **Miércoles 16/12:** entrega final (URL de la versión, evidencia por contrato, resultado del test y lo que falta). Lo que no esté ese día no cuenta.
+- **Miércoles 16/12:** **esbozo** de [`SECUENCIA-INTEGRACION-16.md`](SECUENCIA-INTEGRACION-16.md) + portfolio corto (URL, evidencia, usabilidad, deuda). Lo que no esté ese día no cuenta.
