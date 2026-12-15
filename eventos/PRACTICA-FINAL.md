@@ -27,9 +27,22 @@ Una variante **solo** sigue en el `manifest.json` si cumple **todo** esto en la 
 
 Todas las variantes figuran como firmantes (v0.2.15+; firmas impostas 14/12 donde faltaba PR).
 
-## Corte shell `v0.3.17` (14/12) · evidencia estática Pages
+## Corte shell vivo `v0.3.22` (15/12 noche)
 
-Revisión `remote.js` HTTPS del **latest** de cada variante. Escuchar «visible» = criterio de nota en aula; la tabla es evidencia estática.
+Manifest y batería publicados: [test-todas](https://cesar-andress.github.io/tienda-ucjc-shell/aula/test-todas.html) (permanencia + `@2`).
+
+| Pieza | Tags en shell |
+| --- | --- |
+| Identidad | A `0.3.2` · B `0.6.0` |
+| Descubrimiento | A `0.2.34` · B `0.2.1` · C `0.5.0` |
+| Compra | A `0.3.1` · B `0.5.0` · C `0.4.18` |
+| Datos | B `0.8.0` (**sin A**) |
+
+**FAIL en batería (deben actualizar Pages antes del 16/12):** Descubrimiento B · Compra A · Datos A (fuera).
+
+## Corte shell `v0.3.17` (14/12) · evidencia estática Pages (histórico)
+
+Revisión `remote.js` HTTPS del **latest** de cada variante ese día. Escuchar «visible» = criterio de nota en aula; la tabla es evidencia estática.
 
 | Variante | Tag en shell `v0.3.17` | Permanencia base | Cinco nuevos | Decisión |
 | --- | --- | --- | --- | --- |
