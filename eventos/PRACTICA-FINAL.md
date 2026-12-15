@@ -95,33 +95,35 @@ Alberto Celada Ortega (Erasmus): **Ausente** — fuera de equipos Datos y avisos
 - **E**: cuántas funcionan en la versión publicada el lunes a las 12:00 (evidencia estática Pages + demo en aula cuando haya).
 - **Q**: calidad media de las hechas: 1 completa (funciona, se ve y tiene test) · 0,75 funciona sin test / con fallos menores · 0,5 funciona con fallos graves.
 
-### Notas orientativas por variante (14/12 · evidencia estática; Q estimada)
+### Notas orientativas por variante (15/12 · con `@2`; Q estimada)
+
+`n` ampliado con `@2` firmados 14/12 (deadline Pages **16/12**): Id **9** · Desc **12** · Compra **14** · Datos **13**.
 
 | Variante | Tag evaluado | n | E | Hueco | Q est. | Nota | En shell |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Identidad A | `0.3.1` | 7 | 7 | — | 0,90 | **9,0** | Sí |
-| Identidad B | `0.5.0` | 7 | 7 | — | 0,90 | **9,0** | Sí |
-| Descubrimiento A | `0.2.31` | 9 | 9 | — | 0,90 | **9,0** | Sí |
-| Descubrimiento B | `0.2.1` | 9 | 9 | — | 0,90 | **9,0** | Sí |
-| Descubrimiento C | `0.4.0` | 9 | 9 | — | 0,90 | **9,0** | Sí |
-| Compra A | `0.3.1` | 11 | 11 | — | 0,90 | **9,0** | Sí |
-| Compra B | `0.4.1` | 11 | 11 | — | 0,90 | **9,0** | Sí |
-| Compra C | `0.4.15` | 11 | 10 | sin `seleccion-cambiada@1` | 0,75 | **6,8** | **No** |
-| Datos A | `0.4.0` | 11 | 10 | no emite `lista-pedidos-cambiada@1` | 0,75 | **6,8** | **No** |
-| Datos B | `0.7.0` | 11 | 11 | — | 0,90 | **9,0** | Sí |
+| Identidad A | `0.3.2` | 9 | 9 | — | 0,90 | **9,0** | Sí |
+| Identidad B | `0.5.0` | 9 | 7 | sin `carrito@2`/`lista@2` | 0,75 | **5,8** | Sí |
+| Descubrimiento A | `0.2.34` | 12 | 12 | — | 0,90 | **9,0** | Sí |
+| Descubrimiento B | `0.2.1` | 12 | 9 | sin `@2` | 0,75 | **5,6** | Sí |
+| Descubrimiento C | `0.4.0` | 12 | 9 | sin `@2` | 0,75 | **5,6** | Sí |
+| Compra A | `0.3.1` | 14 | 11 | sin carrito/anadir/lista `@2` | 0,75 | **5,9** | Sí |
+| Compra B | `0.5.0` | 14 | 14 | — | 0,90 | **9,0** | Sí |
+| Compra C | `0.4.18` | 14 | 14 | — | 0,90 | **9,0** | Sí |
+| Datos A | `0.4.0` | 13 | 10 | sin lista `@1`/`@2` | 0,75 | **5,8** | **No** |
+| Datos B | `0.7.0` | 13 | 11 | sin lista/carrito `@2` | 0,75 | **6,3** | Sí |
 
-Q=0,90 = presencia estática completa en `remote.js` (reacción visible / batería de tests no re-auditada en este corte).  
-Q=0,75 = falta un firmado obligatorio de los cinco → sale del shell.
+Q=0,90 = presencia estática completa en `remote.js`.  
+Q=0,75 = falta algún firmado (permanencia o `@2`).
 
-### Medias por grupo (PDF USB 09/12)
+### Medias por grupo (15/12 · con `@2`)
 
 | Grupo | Variantes | Notas | Media |
 | --- | --- | --- | --- |
 | G1 `ucjc-ecommerce-identidad` | Identidad A, Compra B | 9,0 · 9,0 | **9,0** |
-| G2 `dani84mol` | Descubrimiento A, Compra C | 9,0 · 6,8 | **7,9** |
-| G3 `tienda-ucjc-compra` | Compra A, Descubrimiento B | 9,0 · 9,0 | **9,0** |
-| G4 `HansJeffAS` | Datos A | 6,8 | **6,8** |
-| G5 `Juampee` | Identidad B, Descubrimiento C, Datos B | 9,0 · 9,0 · 9,0 | **9,0** |
+| G2 `dani84mol` | Descubrimiento A, Compra C | 9,0 · 9,0 | **9,0** |
+| G3 `tienda-ucjc-compra` | Compra A, Descubrimiento B | 5,9 · 5,6 | **5,8** |
+| G4 `HansJeffAS` | Datos A | 5,8 | **5,8** |
+| G5 `Juampee` | Identidad B, Descubrimiento C, Datos B | 5,8 · 5,6 · 6,3 | **5,9** |
 
 ## Calendario
 
